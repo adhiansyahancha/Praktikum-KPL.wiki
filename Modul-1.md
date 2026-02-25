@@ -106,7 +106,7 @@ Testing, dan Debugging</td>
 	</tbody>
 </table>
 
-# 1.4 Konfigurasi Git
+## 1.4 Konfigurasi Git
 
 Jika belum punya Git:
 1. Unduh [Git untuk Windows](https://git-scm.com/install/windows), pilih yang _Git for Windows/x64 Setup_
@@ -157,14 +157,14 @@ Jika belum punya Git:
 
 18. Verifikasi dengan buka Command Prompt dan ketikkan `git --version`
 
-# 1.5 Instalasi Node.js
+## 1.5 Instalasi Node.js
 Jika belum punya Node.js:
 1. Buka [unduhan Node.js](https://nodejs.org/en/download)
 2. Gulir ke bawah sedikit dan pilih **Windows Intaller (.msi)**
 3. Buka .MSI-nya
 4. Lanjutkan sampai selesai
 
-# 1.6 Buat Repositori GitHub
+## 1.6 Buat Repositori GitHub
 1. Klik tombol `+` di pojok kanan atas dan pilih **New repository**
 <img width="250" alt="add repository image" src="https://github.com/user-attachments/assets/8540c685-f064-493f-8da5-d55a49978c4f" />
 
