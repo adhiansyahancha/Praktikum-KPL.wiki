@@ -1,4 +1,4 @@
-# Modul 1: Pengantar Praktikum Konstruksi Perangkat Lunak
+# Pengantar Praktikum Konstruksi Perangkat Lunak
 
 ## 1.1. Konstruksi Perangkat Lunak
 Konstruksi adalah bagian penting dari rekayasa perangkat lunak. Konstruksi dilakukan untuk
