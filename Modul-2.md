@@ -12,7 +12,109 @@ Pada 2015, JavaScript mendapatkan versi pembaruan yang signifikan, dinamakan ES6
 
 Kini, JavaScript digunakan oleh sekitar 66% pengembang di berbagai belahan dunia per [Survei Stack Overflow 2025](https://survey.stackoverflow.co/2025/technology#most-popular-technologies-language).
 
-## 2.1 Menjalankan JavaScript
-Ada dua cara menjalankan JavaScript
-1. Langsung melalui konsel peramban (`Inspect element` -> `Console`)
-2. Eksekusi dengan _runtime_ Node.js
+## 2.1 Membuat Proyek Node.js
+Agar bisa menjalankan JavaScript dengan Node.js, kita perlu membuat proyek baru.
+
+1. Buat direktori baru di dalam repositori yang sudah dibuat kemarin bernama `02_Pemrograman_JavaScript`.
+
+    <img width="400" alt="image" src="https://github.com/user-attachments/assets/8610517a-e2c2-4f71-a6c2-4f358991be38" />
+
+2. Jalankan perintah `npm init`. Pastikan bahwa konsol mengarah pada lokasi direktori yang sudah dibuat (lihat gambar di atas).
+3. Kamu akan melihat dialog yang akan menuntun pembuatan proyeknya. Tekan `Enter` untuk mengisi secara default (nanti bisa diubah).
+
+    <img width="400" alt="image" src="https://github.com/user-attachments/assets/0419ec09-0d32-4e4f-a012-2b5077a50aa1" />
+
+4. Jika sudah diisikan semuanya, nanti akan ditampilkan bentuk akhirnya. Tekan `Enter` untuk menyudahi pembuatan.
+    <img width="400" alt="image" src="https://github.com/user-attachments/assets/7b9d76a0-0290-4443-8500-685da80a730c" />
+
+## 2.2 Membuat program
+Berkas JavaScript berformat `.js`. Di sini saya akan menamainya `index.js`. Mari kita buat program yang menjumlahkan semua nilai bilangan dalam sebuah larik. 
+
+Contoh:
+
+```text
+Input:
+[10, 20, 30]
+
+Output:
+60
+```
+
+Untuk saat ini kita bisa langsung menuliskan input sebagai variabel. Dalam JavaScript, variabel dideklarasikan dengan `const`. Kode di bawah ini ditutup dengan titik kurung (_semicolon_).
+```javascript
+const arr1 = [10, 20, 30];
+```
+
+Praktik baik ketika kita menulis solusi adalah dengan membungkusnya ke dalam fungsi. Fungsi memungkinkan kita membuat sebuah blok kode yang bisa dipakai lagi di berkas lain. Dalam JavaSript, fungsi dideklarasikan dengan `function NAMA(PARAMETER) {}`.
+```javascript
+const arr1 = [10, 20, 30];
+
+function sumOfArray(arr) {
+    // Deklarasikan variabel
+    // Buat perulangan di sini
+       // Setiap elemen yang lewat, tambahkan ke variabel
+    // Kembalikan hasilnya
+}
+```
+
+Fungsi yang kita buat mengembalikan nilai. Agar kita bisa memprosesnya, panggil fungsinya. Contoh di bawah berikut menggunakan `console.log` untuk mencetak hasilnya.
+
+```javascript
+const arr1 = [10, 20, 30];
+
+function sumOfArray(arr) {
+    // Deklarasikan variabel
+    // Buat perulangan di sini
+       // Setiap elemen yang lewat, tambahkan ke variabel
+    // Kembalikan hasilnya
+}
+
+const result = sumOfArray(arr1);
+console.log(result);
+```
+Untuk menjalankan program, cukup masukkan perintah `node index.js`. Untuk membuka konsol di Visual Studio Code, tekan `` Ctrl+` ``.
+
+## 2.3 Menyimpan perubahan ke repositori di GitHub
+
+1. Pindah lokasi direktori ke repositori (bukan direktori materi)
+
+    <img width="400" alt="image" src="https://github.com/user-attachments/assets/ad7a4065-4681-4add-87d1-b4edc7aae42a" />
+
+2. Cek status repositori dengan `git status`. Jika ada _untracked files_, berarti ada perubahan baru yang belum diperbarui ke GitHub.
+
+    <img width="400" alt="image" src="https://github.com/user-attachments/assets/fffc954a-816f-4b6d-bea2-ea867711e48c" />
+
+3. Tandai perubahan baru sebagai siap perbarui dengan `git add .`. Tanda titik (`.`) di sini berarti menandai _semua_ perubahan yang ada. Jika kamu mendapatkan peringatan seperti di bawah ini, aman untuk diabaikan. Peringatan muncul karena akhiran baris berkas di Windows menggunakan [CRLF](https://stackoverflow.com/a/71364324), sementara Git menggunakan LF, sehingga Git akan mengkonversinya menjadi LF.
+
+    <img width="900" alt="image" src="https://github.com/user-attachments/assets/a956be7c-74d2-49a9-89d5-bba8a7c1f18f" />
+
+4. Lakukan komitmen untuk memperbarui dengan `git commit -m PESAN_PERUBAHAN`. Ganti `PESAN_PERUBAHAN` dengan pesan yang ingin kamu tulis. Mau bentuk pesan yang lebih keren? Gunakan [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/#examples).
+
+    <img width="600" alt="image" src="https://github.com/user-attachments/assets/006e0759-8121-46fd-98c4-ac9dfb8452e2" />
+
+5. Dorong perubahan ke GitHub dengan `git push`.
+
+    <img width="600" alt="image" src="https://github.com/user-attachments/assets/9baf1966-a595-4a05-9de9-c528c796788c" />
+
+## 2.4 Tugas Pendahuluan
+<details>
+  <summary>Buka untuk melihat</summary>
+  
+  Lengkapilah kode `sumOfArray` di atas. Setelah selesai, pastikan fungsi tersebut lolos dengan kasus uji di bawah ini.
+  | Input | Output yang seharusnya |
+  |--------------------|----------------|
+  | [1, 2, 3, 4, 5]    | 15             |
+  | [10, 20, 30]       | 60             |
+  | [0, 0, 0, 0]       | 0              |
+  | [-1, -2, -3, -4]   | -10            |
+  | [5]                | 5              |
+  
+</details>
+
+## 2.5 Tugas Mandiri
+<details>
+  <summary>Buka untuk melihat</summary>
+  
+  Ditunggu ya!
+  
+</details>
