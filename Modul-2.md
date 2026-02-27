@@ -28,49 +28,87 @@ Agar bisa menjalankan JavaScript dengan Node.js, kita perlu membuat proyek baru.
     <img width="400" alt="image" src="https://github.com/user-attachments/assets/7b9d76a0-0290-4443-8500-685da80a730c" />
 
 ## 2.2 Membuat program
-Berkas JavaScript berformat `.js`. Di sini saya akan menamainya `index.js`. Mari kita buat program yang menjumlahkan semua nilai bilangan dalam sebuah larik. 
-
-Contoh:
+Mari kita menyelesaikan masalah "perkalian bilangan-bilangan positif' dalam JavaScript! Dalam modul ini saya akan membuat berkas bernama `index.js`. Ketentuan permasalahannya adalah sebagai berikut:
 
 ```text
+Kalikan semua bilangan positif yang ada dalam sebuah larik.
+
 Input:
-[10, 20, 30]
+[1, -2, 3, -4, 5, -6]
 
 Output:
-60
+15
 ```
 
-Untuk saat ini kita bisa langsung menuliskan input sebagai variabel. Dalam JavaScript, variabel dideklarasikan dengan `const`. Kode di bawah ini ditutup dengan titik kurung (_semicolon_).
+Untuk saat ini kita bisa langsung menuliskan input sebagai variabel. Kode di bawah ini menyatakan variabel dengan `const`, ditutup dengan titik kurung (_semicolon_).
 ```javascript
-const arr1 = [10, 20, 30];
+const arr1 = [1, -2, 3, -4, 5, -6];
 ```
 
-Praktik baik ketika kita menulis solusi adalah dengan membungkusnya ke dalam fungsi. Fungsi memungkinkan kita membuat sebuah blok kode yang bisa dipakai lagi di berkas lain. Dalam JavaSript, fungsi dideklarasikan dengan `function NAMA(PARAMETER) {}`.
+Praktik baik ketika kita menulis solusi adalah dengan membungkusnya ke dalam fungsi. Dengan ini, kita membuat sebuah blok kode bisa dipakai lagi di berkas lain (misalnya untuk diuji di berkas yang terpisah). Dalam JavaSript, fungsi dideklarasikan dengan `function NAMA(PARAMETER) {}`.
 ```javascript
-const arr1 = [10, 20, 30];
+const arr1 = [1, -2, 3, -4, 5, -6];
 
-function sumOfArray(arr) {
+function mulOfArray(arr) {
     // Deklarasikan variabel
     // Buat perulangan di sini
        // Setiap elemen yang lewat, tambahkan ke variabel
     // Kembalikan hasilnya
+}
+```
+
+Ketika kamu menghadapi masalah seperti ini, perhatikan tipe data input dan outpunya. Input pada contoh di atas adalah larik (_array_), yang berarti perlu disebutkan satu per satu. Cara menyebutkan satu per satu adalah dengan perulangan. Perulangan dalam JavaScript disediakan oleh `for`.
+
+```javascript
+const arr1 = [1, -2, 3, -4, 5, -6];
+
+function mulOffArray(arr) {
+    let result = 1;
+    for (let i = 0; i < arr.length; i = i + 1) {
+       // Setiap elemen yang lewat, tambahkan ke variabel
+    }
+    // Kembalikan hasilnya
+}
+```
+
+Di sini kita bertemu dengan `let` dan `arr.length`. Dalam JavaScript, `let` digunakan jika kita ingin variabelnya bisa diubah (`const` sendiri digunakan untuk mencegah variabel bisa diubah) dan `arr.length` merupakan properti yang disediakan oleh larik untuk mengetahui berapa ukuran/jumlah elemen yang dimiliki.
+
+Selanjutnya, kita buat [klausa penjaga](https://refactoring.guru/replace-nested-conditional-with-guard-clauses) (_guard clause_) yang hanya memproses bilangan-bilangan positif dengan `if` dan operasi perbandingan.
+
+```javascript
+const arr1 = [1, -2, 3, -4, 5, -6];
+
+function mulOfArray(arr) {
+    let result = 1;
+    for (let i = 0; i < arr.length; i = i + 1) {
+       if (arr[i] >= 0) {
+           result = result * arr[i];
+       }
+    }
+    
+    return result;
 }
 ```
 
 Fungsi yang kita buat mengembalikan nilai. Agar kita bisa memprosesnya, panggil fungsinya. Contoh di bawah berikut menggunakan `console.log` untuk mencetak hasilnya.
 
 ```javascript
-const arr1 = [10, 20, 30];
+const arr1 = [1, -2, 3, -4, 5, -6];
 
-function sumOfArray(arr) {
-    // Deklarasikan variabel
-    // Buat perulangan di sini
-       // Setiap elemen yang lewat, tambahkan ke variabel
-    // Kembalikan hasilnya
+function mulOfArray(arr) {
+    let result = 1;
+    for (let i = 0; i < arr.length; i = i + 1) {
+       if (arr[i] >= 0) {
+           result = result * arr[i];
+       }
+    }
+    
+    return result;
 }
 
-const result = sumOfArray(arr1);
-console.log(result);
+// Panggil fungsinya
+const arr1Result = mulOfArray(arr1);
+console.log(arr1Result);
 ```
 Untuk menjalankan program, cukup masukkan perintah `node index.js`. Untuk membuka konsol di Visual Studio Code, tekan `` Ctrl+` ``.
 
@@ -100,14 +138,7 @@ Untuk menjalankan program, cukup masukkan perintah `node index.js`. Untuk membuk
 <details>
   <summary>Buka untuk melihat</summary>
   
-  Lengkapilah kode `sumOfArray` di atas. Setelah selesai, pastikan fungsi tersebut lolos dengan kasus uji di bawah ini.
-  | Input | Output yang seharusnya |
-  |--------------------|----------------|
-  | [1, 2, 3, 4, 5]    | 15             |
-  | [10, 20, 30]       | 60             |
-  | [0, 0, 0, 0]       | 0              |
-  | [-1, -2, -3, -4]   | -10            |
-  | [5]                | 5              |
+  Kamu sudah menulis fungsi `mulOfArray`. Ujilah dengan input `[2, 0, 26, 28, -2]`, dengan output yang seharusnya adalah `1456`. Jika kamu menemukan bahwa hasilnya berbeda, bisakah kamu memperbaikinya? Jika kamu menemukan bahwa hasilnya sama, bisakah kamu menjelaskan mengapa demikian?
   
 </details>
 
