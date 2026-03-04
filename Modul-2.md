@@ -171,9 +171,7 @@ module.exports = fizzBuzz;
 4. Jika ada yang gagal lolos, perbaiki lagi
 5. Jika sudah benar semua, dokumentasikan outputnya
 
-Jangan lupa untuk menjelaskan deskpripsinya. Isi dan struktur Tugas Mandiri mengikuti format Tugas Pendahuluan. Cek di [sini](https://github.com/adhiansyahancha/Praktikum-KPL/blob/main/02_Pemrograman_JavaScript/TP/TP_02_Pemrograman_JavaScript.md).
-
-Untuk format berkas Tugas Mandiri adalah `TM_02_Pemrograman_JavaScript.md`
+Isi dan struktur Tugas Mandiri mengikuti format Tugas Pendahuluan. Cek di [sini](https://github.com/adhiansyahancha/Praktikum-KPL/blob/main/02_Pemrograman_JavaScript/TP/TP_02_Pemrograman_JavaScript.md). Untuk format laporan Markdown-nya adalah `TM_02_Pemrograman_JavaScript.md`.
 
 Lihat contoh kode sumbernya untuk Tugas Mandiri di [sini](https://github.com/adhiansyahancha/Praktikum-KPL/tree/main/02_Pemrograman_JavaScript/TM).
 
