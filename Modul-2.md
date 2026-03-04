@@ -147,6 +147,34 @@ Untuk menjalankan program, cukup masukkan perintah `node index.js`. Untuk membuk
 <details>
   <summary>Buka untuk melihat</summary>
   
-  Ditunggu ya!
-  
+Buatlah sebuah fungsi bernama `fizzBuzz` yang menerima input larik (_array_) dan mengembalikan deretan bilangan dan "Fizz" untuk kelipatan 2, "Buzz" untuk kelipatan 7, dan "FizzBuzz" untuk kelipatan 14. Beri nama berkas program sebagai `tm.js` dan taruh di direktori `TM`.
+
+Contoh:
+```javascript
+Input:
+[8, 9, 32, 75, 84]
+
+Output:
+Fizz 9 Fizz 75 FizzBuzz
+```
+
+(Tip: Gunakan operator penyambungan string)
+
+Agar bisa dinilai, pastikan bahwa fungsi bisa diekspor dan lolos uji. Berkas uji bisa dilihat di test.js. Cara menjalankannya:
+1. Unduh dulu berkas `test.js` ([bisa lihat di sini](https://github.com/adhiansyahancha/Praktikum-KPL/blob/main/02_Pemrograman_JavaScript/TM/test.js)) dan taruh di direktori `TM` yang sama dengan `tm.js`.
+2. Ekspor fungsi yang kamu tulis di `tm.js` dengan:
+```javascript
+...
+module.exports = fizzBuzz;
+```
+3. Jalankan test.js dengan `node test.js`
+4. Jika ada yang gagal lolos, perbaiki lagi
+5. Jika sudah benar semua, dokumentasikan outputnya
+
+Jangan lupa untuk menjelaskan deskpripsinya. Isi dan struktur Tugas Mandiri mengikuti format Tugas Pendahuluan. Cek di [sini](https://github.com/adhiansyahancha/Praktikum-KPL/blob/main/02_Pemrograman_JavaScript/TP/TP_02_Pemrograman_JavaScript.md).
+
+Untuk format berkas Tugas Mandiri adalah `TM_02_Pemrograman_JavaScript.md`
+
+Lihat contoh kode sumbernya untuk Tugas Mandiri di [sini](https://github.com/adhiansyahancha/Praktikum-KPL/tree/main/02_Pemrograman_JavaScript/TM).
+
 </details>
