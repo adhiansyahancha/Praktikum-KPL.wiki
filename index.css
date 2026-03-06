@@ -1,0 +1,8 @@
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+.kotak-input {
+    display: block;
+    resize: none;
+}
