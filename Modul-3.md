@@ -64,7 +64,6 @@ Agar tidak harus menulis ulang kode HTML _boilerplate_, kita bisa menggunakan [E
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/3abe60c3-2a5f-49eb-ab15-c05f98842556" />
 </details>
 
-<br>
 Selanjutnya, kita melihat elemen-elemen apa saja yang ada dalam gambar contoh di atas.
 
 1. Elemen "Teks Case Converter" lebih besar dari elemen teks lainnya. Kita bisa menggunakan tag judul `<h1>`.
@@ -138,9 +137,9 @@ Setelah selesai menulis, hubungkan CSS-nya ke HTML dengan `<link>` dan taruh di 
 
 Hasilnya akan seperti ini:
 
-<img width="768" alt="image" src="https://github.com/user-attachments/assets/405d9034-9954-4522-8323-0152cc4bd567" />
+<img width="768" alt="image" src="https://github.com/user-attachments/assets/20fef33e-ecd7-4bce-882f-3aec572cc2e6" />
 
-Untuk bermain-main banyak dengan HTML, kamu bisa lihat-lihar dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements).
+Untuk bermain-main lebih lanjut dengan HTML, kamu bisa cek dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements).
 
 <details>
   <summary>💡 Tips</summary>
@@ -152,9 +151,12 @@ Jika kamu tidak ingin harus menyegarkan ulang laman HTML, kamu bisa menggunakan 
 <details>
   <summary>Buka untuk melihat</summary>
   
-Buatlah tata letak laman yang kamu buat berada di tengah seperti di bawah ini.
+Buatlah tata letak laman yang kamu buat berada di tengah seperti di bawah ini, dan juga ubah font-nya dengan Inconsolata dari [Google Fonts](https://fonts.google.com).
 
-<img width="768" alt="image" src="https://github.com/user-attachments/assets/6e4b5e4a-8acd-42e2-a332-1008d2eb187a" />
+<img width="768" alt="image" src="https://github.com/user-attachments/assets/7806afde-0808-4e5f-8d2b-ef4b63276a41" />
+
+Format penamaan berkas TP-nya adalah `TP_03_GUI_dengan_HTML_dan_CSS.md`.
+
 </details>
 
 ## 3.5 Tugas Mandiri
