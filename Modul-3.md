@@ -84,7 +84,7 @@ Tuliskan semuanya di `index.html`.
     <textarea class="kotak-input" id="editor-kecil" rows="10" cols="60" placeholder="Kata-kata..."></textarea>
     <p>
         Huruf: <span id="hf">0</span>,
-        huruf besar: <span id="hb">0</span>
+        huruf besar: <span id="hb">0</span>,
         huruf kecil: <span id="hk">0</span>
     </p>
     <div>
@@ -96,11 +96,9 @@ Tuliskan semuanya di `index.html`.
 ...
 ```
 
-Apa itu atribut `id` dan `class`? Pada dasarnya, mereka adalah atribut pengenal elemen. `id` ditujukan untuk satu elemen unik, sementara `class` ditujukan untuk beberapa elemen atau elemen umum.
+Kamu mungkin bertanya-tanya mengenai apa yang ada di isi elemen itu. Fitur-fitur ini bernama atribut HTML. Setiap elemen memiliki atribut khususnya sendiri, tetapi atribut yang bisa kita gunakan secara umum adalah `id`, `class`, dan [ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA).
 
-Pada saat ini kita belum menambahkan CSS. Kamu bebas menambahkan CSS-nya seperti apa. Kita bisa menulisnya di `index.css` yang sudah kita buat sebelumnya.
-
-Mari kita beri gaya untuk `<textarea>`. Karena elemennya diberi kelas berupa `kotak-input`, kita akan tulis `.kotak-input` sebagai elemen yang dipilih (_selector_). Tanda titik (`.`) di sini menunjukkan bahwa ia adalah kelas.
+Pada saat ini kita belum menambahkan CSS. Kita bisa menulisnya di `index.css`. Mari kita beri gaya untuk `<textarea>`. Karena elemennya diberi kelas berupa `kotak-input`, kita akan tulis untuk `.kotak-input` (_selector_), dengan tanda titik (`.`) di sini menunjukkan bahwa ia adalah kelas.
 
 ```css
 .kotak-input {
@@ -109,7 +107,20 @@ Mari kita beri gaya untuk `<textarea>`. Karena elemennya diberi kelas berupa `ko
 }
 ```
 
-Setelah itu, hubungkan CSS ke HTML dengan `<link>` dan taruh di dalam `<head>`. Teknik ini dikenal dengan _external CSS_, karena kita mengambil dari berkas CSS di luar.
+Bagaimana kalau kita beri warna untuk angka-angkanya?
+
+```css
+.kotak-input {
+    display: block;
+    resize: none;
+}
+```
+
+Ada dua properti yang kita terapkan di sini:
+1. `display: block` akan membuat elemen menempati satu blok baris penuh daripada ditaruh di samping elemen lain.
+2. `resize: none` akan mencegah ukuran elemen diubah-ubah oleh pengguna
+
+Setelah itu, hubungkan CSS ke HTML dengan `<link>` dan taruh di dalam `<head>`.
 
 ```html
 <head>
@@ -120,19 +131,20 @@ Setelah itu, hubungkan CSS ke HTML dengan `<link>` dan taruh di dalam `<head>`. 
 
 Hasilnya akan seperti ini:
 
-[Gambar taruh di sini]
+<img width="768" alt="image" src="https://github.com/user-attachments/assets/22ccf5bb-97de-4a3f-877a-7783fae4d938" />
 
+<details>
+  <summary>💡 Tips</summary>
+  
 Jika kamu tidak ingin harus menyegarkan ulang laman HTML, kamu bisa menggunakan ekstensi [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer). Lihat tutorialnya di [sini](https://medium.com/udacoding/mengenal-teknologi-live-server-di-visual-studio-code-d918cbdf501f).
+</details>
 
 ## 3.4 Tugas Pendahuluan
 <details>
   <summary>Buka untuk melihat</summary>
   
-Buatlah tampilan HTML yang sudah kamu buat dibuat seindah dan sekreatif mungkin dengan CSS, dengan minimal:
+Buatlah tata letak laman yang kamu buat berada di tengah seperti ini:
 
-1. Menggunakan fonta dari [Google Fonts](https://fonts.google.com/).
-2. Ada [favicon-nya](https://en.wikipedia.org/wiki/Favicon).
-3. Bisa menjelaskan kreasi apa aja yang kamu tambahkan.
 
 Cek dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements) untuk cari tahu tag-tag HTML apa saja yang ada.
 </details>
