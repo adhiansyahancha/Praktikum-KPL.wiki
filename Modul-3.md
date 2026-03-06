@@ -107,20 +107,27 @@ Pada saat ini kita belum menambahkan CSS. Kita bisa menulisnya di `index.css`. M
 }
 ```
 
-Bagaimana kalau kita beri warna untuk angka-angkanya?
+Ada dua properti yang kita terapkan di sini:
+1. `display: block` akan membuat elemen menempati satu blok baris penuh daripada ditaruh di samping elemen lain.
+2. `resize: none` akan mencegah ukuran elemen diubah-ubah oleh pengguna
+
+Bagaimana kalau kita beri warna dan huruf tebal untuk angka-angkanya?
 
 ```css
 .kotak-input {
     display: block;
     resize: none;
 }
+
+p > span {
+    color: coral; /* atau juga bisa pakai kode hex-nya, #FF7F50 */
+    font-weight: bold;
+}
 ```
 
-Ada dua properti yang kita terapkan di sini:
-1. `display: block` akan membuat elemen menempati satu blok baris penuh daripada ditaruh di samping elemen lain.
-2. `resize: none` akan mencegah ukuran elemen diubah-ubah oleh pengguna
+Seperti operasi matematika, [CSS memiliki preseden](https://specifishity.com/) untuk _selector_ apa yang lebih diindahkan dulu. Pada contoh di atas, _selector_ kelas lebih tinggi tingkatnya daripada _selector_ elemen HTML. Namun, `p > span` di sini tidak berarti bahwa kita menerapkan pengindahan pada `p` dan `span`, tetapi kita mengindahkan `span` yang merupakan anak langsung dari `p`.
 
-Setelah itu, hubungkan CSS ke HTML dengan `<link>` dan taruh di dalam `<head>`.
+Setelah selesai menulis, hubungkan CSS-nya ke HTML dengan `<link>` dan taruh di dalam `<head>`.
 
 ```html
 <head>
@@ -131,7 +138,9 @@ Setelah itu, hubungkan CSS ke HTML dengan `<link>` dan taruh di dalam `<head>`.
 
 Hasilnya akan seperti ini:
 
-<img width="768" alt="image" src="https://github.com/user-attachments/assets/22ccf5bb-97de-4a3f-877a-7783fae4d938" />
+<img width="768" alt="image" src="https://github.com/user-attachments/assets/405d9034-9954-4522-8323-0152cc4bd567" />
+
+Untuk bermain-main banyak dengan HTML, kamu bisa lihat-lihar dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements).
 
 <details>
   <summary>💡 Tips</summary>
@@ -143,10 +152,9 @@ Jika kamu tidak ingin harus menyegarkan ulang laman HTML, kamu bisa menggunakan 
 <details>
   <summary>Buka untuk melihat</summary>
   
-Buatlah tata letak laman yang kamu buat berada di tengah seperti ini:
+Buatlah tata letak laman yang kamu buat berada di tengah seperti di bawah ini.
 
-
-Cek dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements) untuk cari tahu tag-tag HTML apa saja yang ada.
+<img width="768" alt="image" src="https://github.com/user-attachments/assets/6e4b5e4a-8acd-42e2-a332-1008d2eb187a" />
 </details>
 
 ## 3.5 Tugas Mandiri
