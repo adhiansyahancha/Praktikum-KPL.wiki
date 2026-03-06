@@ -5,7 +5,7 @@ HTML (_Hypertext Markup Language_) adalah [bahasa markah](https://stackoverflow.
 
 Secara historis, spesifikasi HTML menjadi konflik antara dua organisasi, yaitu [W3C](https://www.w3.org/about/) dan [WHATWG](https://whatwg.org/faq), yang masing-masing menetapkan spesifikasinya sendiri. WHATWG dibentuk pada 2004 sebagai tanggapan atas keputusan W3C untuk beralih fokus ke XHTML, sebuah penyusunan ulang HTML4 dengan XML. [Pada 2019](https://www.w3.org/2019/04/WHATWG-W3C-MOU.html), W3C dan WHATWG bersepakat bahwa W3C akan meninggalkan upayanya membuat spesifikasi sendiri dan mendukung penuh upaya WHATWG untuk memelihara spesifikasi HTML. Kini, WHATWG sepenuhnya mengelola dan memelihara spesifikasi.
 
-CSS adalah bahasa pengayaan khususnya untuk memgindahkan tampilan dokumen Web (HTML). Pertama kali diusulkan oleh Håkon Wium Lie [pada 1994](https://www.w3.org/People/howcome/p/cascade.html), CSS sering digunakan untuk melengkapi HTML, meskipun juga bisa digunakan untuk [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG). Veris terkininya adalah CSS3.
+CSS (_Cascading Style Sheets_) adalah bahasa pengayaan khususnya untuk memgindahkan tampilan dokumen Web (HTML). Pertama kali diusulkan oleh Håkon Wium Lie [pada 1994](https://www.w3.org/People/howcome/p/cascade.html), CSS sering digunakan untuk melengkapi HTML, meskipun juga bisa digunakan untuk [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG). Veris terkininya adalah CSS3.
 
 Spesifikasi CSS ditetapkan oleh W3C.
 
@@ -147,7 +147,27 @@ Untuk bermain-main lebih lanjut dengan HTML, kamu bisa cek dokumentasi di [Mozil
 Jika kamu tidak ingin harus menyegarkan ulang laman HTML, kamu bisa menggunakan ekstensi [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer). Lihat tutorialnya di [sini](https://medium.com/udacoding/mengenal-teknologi-live-server-di-visual-studio-code-d918cbdf501f).
 </details>
 
-## 3.4 Tugas Pendahuluan
+### 3.4 Manipulasi HTML dengan JavaScript
+HTML pada dasarnya adalah kode sumber: Ia hanya menyajikan format dokumen yang tertata rapi. Agar HTML bisa dimanipulasi oleh JavaScript, peramban menyediakan sejenis API yang dikenal dengan [DOM](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API) (_Document Object Model_). Ini memungkinkan JavaScript mengambil data elemen HTML. DOM direpresentasikan sebagai struktur data pohon dengan `document` seabgai akarnya dan elemen-elemennya sebagai simpul-simpulnya.
+
+Dengan DOM, kita bisa membuat HTML beraksi layakanya aplikasi desktop yang bisa diklik dan muncul hasilnya. Inilah yang dinamakan _event-driven programming_. Kode contoh di bawah ini memungkinkan elemen "Huruf" menghitung berapa banyak huruf yang ada di kotak input:
+```javascript
+const editorElement = document.getElementById("editor-kecil");
+const charCountElement = document.getElementById("hf");
+
+editorElement.addEventListener("input", (event) => {
+    const textLength = event.target.value.length;
+    charCountElement.textContent = textLength;
+});
+```
+
+Logika umum DOM adalah:
+1. Ambil data DOM sebuah elemen dengan `getElementById`
+2. Tambahkan aksi aktif pada elemen dengan `addEventListener`
+
+Menerapkan aksi untuk DOM biasanya melibatkan satu elemen unik, yang ditandai dengan atribut `id`.
+
+## 3.5 Tugas Pendahuluan
 <details>
   <summary>Buka untuk melihat</summary>
   
@@ -159,7 +179,7 @@ Format penamaan berkas TP-nya adalah `TP_03_GUI_dengan_HTML_dan_CSS.md`.
 
 </details>
 
-## 3.5 Tugas Mandiri
+## 3.6 Tugas Mandiri
 <details>
   <summary>Buka untuk melihat</summary>
   
