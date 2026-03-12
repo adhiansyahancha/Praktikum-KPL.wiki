@@ -140,7 +140,11 @@ Cek dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-
 ## 3.5 Tugas Mandiri
 <details>
   <summary>Buka untuk melihat</summary>
-  
-Akan segera mendatang!
+
+Setelah kamu menyelesaikan tugas pendahuluan (bisa buka di atas), terapkanlah fungsi untuk (1) menghitung huruf kecil yang disediakan di `#hk`, (2) mengubah huruf kecil ke huruf besar ketika pengguna menekan tombol `#huruf-besar`, dan (3) mengubah huruf besar ke huruf kecil ketika pengguna menekan tombol `#huruf-kecil`.
+
+Kemudian, hapuslah fitur "Paragrafkan" dari alat.
+
+NOTE: Asprak akan mereplikasi hasil tugas teman-teman apakah sesuai dengan harapan DAN apakah output, kode sumber, dan deskripsi sama sesuai.
 
 </details>
