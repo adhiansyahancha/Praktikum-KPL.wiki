@@ -5,7 +5,7 @@ HTML (_Hypertext Markup Language_) adalah [bahasa markah](https://stackoverflow.
 
 Secara historis, spesifikasi HTML menjadi konflik antara dua organisasi, yaitu [W3C](https://www.w3.org/about/) dan [WHATWG](https://whatwg.org/faq), yang masing-masing menetapkan spesifikasinya sendiri. WHATWG dibentuk pada 2004 sebagai tanggapan atas keputusan W3C untuk beralih fokus ke XHTML, sebuah penyusunan ulang HTML4 dengan XML. [Pada 2019](https://www.w3.org/2019/04/WHATWG-W3C-MOU.html), W3C dan WHATWG bersepakat bahwa W3C akan meninggalkan upayanya membuat spesifikasi sendiri dan mendukung penuh upaya WHATWG untuk memelihara spesifikasi HTML. Kini, WHATWG sepenuhnya mengelola dan memelihara spesifikasi.
 
-CSS adalah bahasa pengayaan khususnya untuk memgindahkan tampilan dokumen Web (HTML). Pertama kali diusulkan oleh Håkon Wium Lie [pada 1994](https://www.w3.org/People/howcome/p/cascade.html), CSS sering digunakan untuk melengkapi HTML, meskipun juga bisa digunakan untuk [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG). Veris terkininya adalah CSS3.
+CSS (_Cascading Style Sheets_) adalah bahasa pengayaan khususnya untuk memgindahkan tampilan dokumen Web (HTML). Pertama kali diusulkan oleh Håkon Wium Lie [pada 1994](https://www.w3.org/People/howcome/p/cascade.html), CSS sering digunakan untuk melengkapi HTML, meskipun juga bisa digunakan untuk [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG). Veris terkininya adalah CSS3.
 
 Spesifikasi CSS ditetapkan oleh W3C.
 
@@ -64,7 +64,6 @@ Agar tidak harus menulis ulang kode HTML _boilerplate_, kita bisa menggunakan [E
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/3abe60c3-2a5f-49eb-ab15-c05f98842556" />
 </details>
 
-<br>
 Selanjutnya, kita melihat elemen-elemen apa saja yang ada dalam gambar contoh di atas.
 
 1. Elemen "Teks Case Converter" lebih besar dari elemen teks lainnya. Kita bisa menggunakan tag judul `<h1>`.
@@ -84,7 +83,7 @@ Tuliskan semuanya di `index.html`.
     <textarea class="kotak-input" id="editor-kecil" rows="10" cols="60" placeholder="Kata-kata..."></textarea>
     <p>
         Huruf: <span id="hf">0</span>,
-        huruf besar: <span id="hb">0</span>
+        huruf besar: <span id="hb">0</span>,
         huruf kecil: <span id="hk">0</span>
     </p>
     <div>
@@ -96,11 +95,9 @@ Tuliskan semuanya di `index.html`.
 ...
 ```
 
-Apa itu atribut `id` dan `class`? Pada dasarnya, mereka adalah atribut pengenal elemen. `id` ditujukan untuk satu elemen unik, sementara `class` ditujukan untuk beberapa elemen atau elemen umum.
+Kamu mungkin bertanya-tanya mengenai apa yang ada di isi elemen itu. Fitur-fitur ini bernama atribut HTML. Setiap elemen memiliki atribut khususnya sendiri, tetapi atribut yang bisa kita gunakan secara umum adalah `id`, `class`, dan [ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA).
 
-Pada saat ini kita belum menambahkan CSS. Kamu bebas menambahkan CSS-nya seperti apa. Kita bisa menulisnya di `index.css` yang sudah kita buat sebelumnya.
-
-Mari kita beri gaya untuk `<textarea>`. Karena elemennya diberi kelas berupa `kotak-input`, kita akan tulis `.kotak-input` sebagai elemen yang dipilih (_selector_). Tanda titik (`.`) di sini menunjukkan bahwa ia adalah kelas.
+Pada saat ini kita belum menambahkan CSS. Kita bisa menulisnya di `index.css`. Mari kita beri gaya untuk `<textarea>`. Karena elemennya diberi kelas berupa `kotak-input`, kita akan tulis untuk `.kotak-input` (_selector_), dengan tanda titik (`.`) di sini menunjukkan bahwa ia adalah kelas.
 
 ```css
 .kotak-input {
@@ -109,7 +106,27 @@ Mari kita beri gaya untuk `<textarea>`. Karena elemennya diberi kelas berupa `ko
 }
 ```
 
-Setelah itu, hubungkan CSS ke HTML dengan `<link>` dan taruh di dalam `<head>`. Teknik ini dikenal dengan _external CSS_, karena kita mengambil dari berkas CSS di luar.
+Ada dua properti yang kita terapkan di sini:
+1. `display: block` akan membuat elemen menempati satu blok baris penuh daripada ditaruh di samping elemen lain.
+2. `resize: none` akan mencegah ukuran elemen diubah-ubah oleh pengguna
+
+Bagaimana kalau kita beri warna dan huruf tebal untuk angka-angkanya?
+
+```css
+.kotak-input {
+    display: block;
+    resize: none;
+}
+
+p > span {
+    color: coral; /* atau juga bisa pakai kode hex-nya, #FF7F50 */
+    font-weight: bold;
+}
+```
+
+Seperti operasi matematika, [CSS memiliki preseden](https://specifishity.com/) untuk _selector_ apa yang lebih diindahkan dulu. Pada contoh di atas, _selector_ kelas lebih tinggi tingkatnya daripada _selector_ elemen HTML. Namun, `p > span` di sini tidak berarti bahwa kita menerapkan pengindahan pada `p` dan `span`, tetapi kita mengindahkan `span` yang merupakan anak langsung dari `p`.
+
+Setelah selesai menulis, hubungkan CSS-nya ke HTML dengan `<link>` dan taruh di dalam `<head>`.
 
 ```html
 <head>
@@ -120,24 +137,49 @@ Setelah itu, hubungkan CSS ke HTML dengan `<link>` dan taruh di dalam `<head>`. 
 
 Hasilnya akan seperti ini:
 
-[Gambar taruh di sini]
+<img width="768" alt="image" src="https://github.com/user-attachments/assets/20fef33e-ecd7-4bce-882f-3aec572cc2e6" />
 
+Untuk bermain-main lebih lanjut dengan HTML, kamu bisa cek dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements).
+
+<details>
+  <summary>💡 Tips</summary>
+  
 Jika kamu tidak ingin harus menyegarkan ulang laman HTML, kamu bisa menggunakan ekstensi [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer). Lihat tutorialnya di [sini](https://medium.com/udacoding/mengenal-teknologi-live-server-di-visual-studio-code-d918cbdf501f).
+</details>
 
-## 3.4 Tugas Pendahuluan
+### 3.4 Manipulasi HTML dengan JavaScript
+HTML pada dasarnya adalah kode sumber: Ia hanya menyajikan format dokumen yang tertata rapi. Agar HTML bisa dimanipulasi oleh JavaScript, peramban menyediakan sejenis API yang dikenal dengan [DOM](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API) (_Document Object Model_). Ini memungkinkan JavaScript mengambil data elemen HTML. DOM direpresentasikan sebagai struktur data pohon dengan `document` seabgai akarnya dan elemen-elemennya sebagai simpul-simpulnya.
+
+Dengan DOM, kita bisa membuat HTML beraksi layakanya aplikasi desktop yang bisa diklik dan muncul hasilnya. Inilah yang dinamakan _event-driven programming_. Kode contoh di bawah ini memungkinkan elemen "Huruf" menghitung berapa banyak huruf yang ada di kotak input:
+```javascript
+const editorElement = document.getElementById("editor-kecil");
+const charCountElement = document.getElementById("hf");
+
+editorElement.addEventListener("input", (event) => {
+    const textLength = event.target.value.length;
+    charCountElement.textContent = textLength;
+});
+```
+
+Logika umum DOM adalah:
+1. Ambil data DOM sebuah elemen dengan `getElementById`
+2. Tambahkan aksi aktif pada elemen dengan `addEventListener`
+
+Menerapkan aksi untuk DOM biasanya melibatkan satu elemen unik, yang ditandai dengan atribut `id`.
+
+## 3.5 Tugas Pendahuluan
 <details>
   <summary>Buka untuk melihat</summary>
   
-Buatlah tampilan HTML yang sudah kamu buat dibuat seindah dan sekreatif mungkin dengan CSS, dengan minimal:
+Buatlah tata letak laman yang kamu buat berada di tengah seperti di bawah ini, dan juga ubah font-nya dengan Inconsolata dari [Google Fonts](https://fonts.google.com).
 
-1. Menggunakan fonta dari [Google Fonts](https://fonts.google.com/).
-2. Ada [favicon-nya](https://en.wikipedia.org/wiki/Favicon).
-3. Bisa menjelaskan kreasi apa aja yang kamu tambahkan.
+<img width="768" alt="image" src="https://github.com/user-attachments/assets/7806afde-0808-4e5f-8d2b-ef4b63276a41" />
 
-Cek dokumentasi di [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements) untuk cari tahu tag-tag HTML apa saja yang ada.
+Format penamaan berkas TP-nya adalah `TP_03_GUI_dengan_HTML_dan_CSS.md`.
+
 </details>
 
-## 3.5 Tugas Mandiri
+## 3.6 Tugas Mandiri
 <details>
   <summary>Buka untuk melihat</summary>
 
