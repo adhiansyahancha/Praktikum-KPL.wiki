@@ -3,9 +3,22 @@
     text-align: justify;
 }
 
-body {
+.grup-h {
+    margin: 5px 0;
+}
+
+.grup-tg {
+    margin: 15px 0;
+}
+
+.bagian-utama {
     max-width: fit-content;
     margin: 0 auto;
+}
+
+.dark-mode {
+    background-color: #171b25;
+    color: #EBECF7;
 }
 
 .kotak-input {

@@ -185,7 +185,36 @@ Format penamaan berkas TP-nya adalah `TP_03_GUI_dengan_HTML_dan_CSS.md`.
 
 Setelah kamu menyelesaikan tugas pendahuluan (bisa buka di atas), terapkanlah fungsi untuk (1) menghitung huruf kecil yang disediakan di `#hk`, (2) mengubah huruf kecil ke huruf besar ketika pengguna menekan tombol `#huruf-besar`, dan (3) mengubah huruf besar ke huruf kecil ketika pengguna menekan tombol `#huruf-kecil`.
 
+Untuk nomor 2 dan 3, tampilkan hasilnya di dalam `editor-kecil`.
+
 Kemudian, hapuslah fitur "Paragrafkan" dari alat.
+
+Contoh 1 (hitung huruf kecil):
+```txt
+Input:
+reverse one nine nine nine
+
+Output:
+Huruf kecil: 22
+```
+
+Contoh 2 (huruf besar semua):
+```txt
+Input:
+reverse one nine nine nine
+
+Output:
+REVERSE ONE NINE NINE NINE
+```
+
+Contoh 3 (huruf kecil semua):
+```txt
+Input:
+reverse one nine nine nine
+
+Output:
+reverse one nine nine nine
+```
 
 NOTE: Asprak akan mereplikasi hasil tugas teman-teman apakah sesuai dengan harapan DAN apakah output, kode sumber, dan deskripsi sama sesuai.
 
