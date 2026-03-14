@@ -10,7 +10,7 @@ Otomata adalah mesin abstrak yang mengurai input ke dalam berbagai keadaan, dise
 
 > Contoh otomata untuk ekspresi reguler `ab*`. Warna merah adalah awal _state_ sementara lingaran konsentrik (tengah) adalah akhir _state_.
 
-Dalam konstruksi perangkat luank, kita konkretkan "mesin abstrak" ini sebagai manajemen _state_. Saking abstraknya konsep ini, penerapan bisa beragam dari representasi penyimpanan di HTML hingga manajemen berskala besar yang disimpan di peladen jauh.
+Dalam konstruksi perangkat lunak, kita konkretkan "mesin abstrak" ini sebagai manajemen _state_. Saking abstraknya konsep ini, penerapan bisa beragam dari representasi penyimpanan di HTML hingga manajemen berskala besar yang disimpan di peladen jauh.
 
 Di satu kasus, manajemen _state_ diterapkan untuk UI, tetapi tidak pada programnya. Di satu kasus, manajemen _state_ diterapkan untuk program, tetapi tidak untuk UI-nya. Meskipun begitu, hampir setiap elemen perangkat lunak menyimpan _state_, dengan sebagian besar dinyatakan [secara implisit](https://statecharts.dev/benefit-explicit.html). Memutar lagu di Spotify bisa dicatat sebagai _state_, entah itu dilakukan di balik layar atau ternyata ada di depan mata.
 
