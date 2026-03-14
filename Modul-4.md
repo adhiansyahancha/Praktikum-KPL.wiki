@@ -4,9 +4,15 @@
 
 Kita bisa menata program komputer memecahkan masalahnya dalam cara tertentu. Modul ini akan menggunakan cara tertentu bernama **otomata (_automata_)**, tetapi lebih akuratnya bernama **pemrograman berbasis otomata** (_automata-based programming_).
 
-Otomata adalah mesin abstrak yang mengurai input ke dalam berbagai keadaan, disebut _state_, tahap demi tahap, hingga sampai pada _state_ yang diinginkan (atau tidak diinginkan). Dalam konstruksi perangkat luank, kita konkretkan "mesin abstrak" ini sebagai manajemen _state_. Saking abstraknya konsep ini, penerapan bisa beragam dari representasi penyimpanan di HTML hingga manajemen berskala besar yang disimpan di peladen jauh. 
+Otomata adalah mesin abstrak yang mengurai input ke dalam berbagai keadaan, disebut _state_, tahap demi tahap, hingga sampai pada _state_ yang diinginkan (atau tidak diinginkan). Otomata terdiri dari satu atau sekumpulan _state_ dihubungkan oleh transisi (panah) yang memungkinkan sistem berpindah dari satu _state_ ke _state_ lainnya. Setiap otomata memiliki awal _state_ dan akhir _state_, dan perpindahannya dipicu oleh masukan.
 
-Di satu kasus, manajemen _state_ diterapkan untuk UI, tetapi tidak pada programnya. Di satu kasis, manajemen _state_ diterapkan untuk program, tetapi tidak untuk UI-nya. Meskipun begitu, hampir setiap elemen perangkat lunak menyimpan _state_, dengan sebagian besar dinyatakan [secara implisit](https://statecharts.dev/benefit-explicit.html). Memutar lagu di Spotify bisa dicatat sebagai _state_, entah itu dilakukan di balik layar atau ternyata ada di depan mata.
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/b0acd98b-5381-4d4e-9f11-164d1c44feed" />
+
+> Contoh otomata untuk ekspresi reguler `ab*`. Warna merah adalah awal _state_ sementara lingaran konsentrik (tengah) adalah akhir _state_.
+
+Dalam konstruksi perangkat luank, kita konkretkan "mesin abstrak" ini sebagai manajemen _state_. Saking abstraknya konsep ini, penerapan bisa beragam dari representasi penyimpanan di HTML hingga manajemen berskala besar yang disimpan di peladen jauh.
+
+Di satu kasus, manajemen _state_ diterapkan untuk UI, tetapi tidak pada programnya. Di satu kasus, manajemen _state_ diterapkan untuk program, tetapi tidak untuk UI-nya. Meskipun begitu, hampir setiap elemen perangkat lunak menyimpan _state_, dengan sebagian besar dinyatakan [secara implisit](https://statecharts.dev/benefit-explicit.html). Memutar lagu di Spotify bisa dicatat sebagai _state_, entah itu dilakukan di balik layar atau ternyata ada di depan mata.
 
 Beberapa [konsep penting](https://namastedev.com/blog/state-management-strategies-without-frameworks-vanilla-patterns-that-scale/) dalam manajemen _state_ adalah sebagai berikut.
 1. State: Data yang merepresentasikan keadaan program
@@ -135,7 +141,7 @@ buttonDarkElement.addEventListener("click", (event) => {
 
 <br>
 
-Jika kamu perhatikan lebih dalam, elemen `<html>` akan memiliki kelas `dark-mode` ketika mode gelap diaktifkan. Inilah salah satu bentuk _state_ yang implisit. _State_-nya ada, tetapi belum ada struktur data yang didedikasikan untuk menangani _state_.
+Jika kamu perhatikan lebih dalam, elemen `<html>` akan memiliki kelas `dark-mode` ketika mode gelap diaktifkan. Inilah salah satu bentuk _state_ yang implisit. _State_-nya ada, tetapi belum ada struktur data yang didedikasikan untuk menangani _state_. Sejauh ini, kita memiliki dua _state_, yaitu mode terang dan mode gelap, digerakkan (dipindahkan) oleh interaksi pengguna mengklik tombol terkait.
 
 ## 4.4 Tugas Pendahuluan
 
