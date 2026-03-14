@@ -8,8 +8,6 @@ Otomata adalah mesin abstrak yang mengurai input ke dalam berbagai keadaan, dise
 
 Dalam konstruksi perangkat luank, kita konkretkan "mesin abstrak" ini sebagai manajemen _state_.
 
-
-
 ## 4.2 Apa itu _table-driven construction_?
 
 Konstruksi berbasis tabel, atau _table-driven construction_, adalah ide untuk [mencari data/informasi dalam tabel](https://stackoverflow.com/a/28268626) (atau sejenis struktur data dua dimensi) daripada menggunakan logika.
@@ -45,14 +43,14 @@ console.log(
 
 Setelah menyusun Pengkoversi Gaya Teks, kita akan menambah fitur model gelap agar pengguna bisa menggunakannya di malam hari.
 
-[Gambar gelap]
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/12e712f6-169f-4c04-8fb6-f6a3cc6c8f7c" />
 
 Kita bis mulai dari CSS-nya terlebih dahulu. Berikut ini adalah spesifikasi warnanya.
 
 | Properti             | Nilai   |
 |----------------------|---------|
-| Warna latar belakang | #171b25 |
-| Warna teks           | #EBECF7 |
+| Warna latar belakang | [#171b25](https://encycolorpedia.com/171b25) |
+| Warna teks           | [#ebecf7](https://encycolorpedia.com/ebecf7) |
 
 Siapkan selektor baru berupa kelas bernama `mode-gelap`.
 
@@ -70,11 +68,7 @@ Siapkan selektor baru berupa kelas bernama `mode-gelap`.
 
 <br>
 
-Agar kita bisa mewujudkan fungsionalitas mode gelap, kita akan bermain dengan DOM JavaScript.
-
-Di HTML, tambahkan dua `<button>` untuk menyalakan mode gelap dan mode terang di bawah tombol pengubah besar kecil teks. 
-
-Berikan ID `tombol-terang` dan `tombol-gelap` ke masing-masing tombol, sekaligus beri nama "Mode Terang" dan "Mode Gelap" ke masing-masing tombol.
+Agar kita bisa mewujudkan fungsionalitas mode gelap, HTML, CSS, dan JavaScript-nya harus bekerja sama. Mulai dari HTML, tambahkan dua `<button>` untuk menyalakan mode gelap dan mode terang di bawah tombol pengubah besar kecil teks. Berikan ID `tombol-terang` dan `tombol-gelap` ke masing-masing tombol, sekaligus beri nama "Mode Terang" dan "Mode Gelap" ke masing-masing tombol.
 
 <details>
 
@@ -93,9 +87,7 @@ Berikan ID `tombol-terang` dan `tombol-gelap` ke masing-masing tombol, sekaligus
 
 <br>
 
-Jika sudah, kita tambahkan interaksinya di JavaScript.
-
-Pada `index.js`, ambil kedua elemen tombol dan simpan ke dalam variabel masing-masing.
+Jika sudah, kita tambahkan interaksinya di JavaScript. Pada `index.js`, ambil kedua elemen tombol dan simpan ke dalam variabel masing-masing.
 
 <details>
 
@@ -138,7 +130,7 @@ buttonDarkElement.addEventListener("click", (event) => {
 
 <br>
 
-Manipulasi DOM tersebut merupakan bentuk _state_ yang sangat sederhana [dan implisit](https://statecharts.dev/benefit-explicit.html).
+Manipulasi DOM tersebut merupakan bentuk _state_ yang sangat sederhana [dan implisit](https://statecharts.dev/benefit-explicit.html). Jika kamu perhatikan lebih dalam, elemen `<html>` akan memiliki kelas `dark-mode` ketika mode gelap diaktifkan.
 
 ## 4.4 Tugas Pendahuluan
 
@@ -146,11 +138,13 @@ Manipulasi DOM tersebut merupakan bentuk _state_ yang sangat sederhana [dan impl
 
   <summary>Buka untuk melihat</summary>
 
-Tambahkan mode gelap sekaligus untuk `editor-kecil` dan tombol-tombolnya. Ketentuan warna untuk latar belakang `editor-kecil` adalah #2e3443, sementara untuk tombol adalah #29ddcc. Teks untuk tombol tetap mengikuti warna teks sebelumnya.
+Tambahkan mode gelap sekaligus untuk `editor-kecil` dan tombol-tombolnya. Ketentuan warna untuk latar belakang `editor-kecil` adalah [#2e3443](https://encycolorpedia.com/2e3443), sementara untuk tombol adalah [#29ddcc](https://encycolorpedia.com/29ddcc). Teks untuk tombol tetap mengikuti warna teks sebelumnya.
 
 Untuk menghapus pinggiran tombol, nyatakan properti `border` untuk tidak ditunjukkan.
 
-![alt text](image.png)
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a0330caf-09d0-4aa7-9dc9-b2987d5c9358" />
+
+> Contoh tampilan
 
 </details>
 
