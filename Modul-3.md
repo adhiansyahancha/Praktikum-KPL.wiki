@@ -189,31 +189,35 @@ Untuk nomor 2 dan 3, tampilkan hasilnya di dalam `editor-kecil`.
 
 Kemudian, hapuslah fitur "Paragrafkan" dari alat.
 
-Contoh 1 (hitung huruf kecil):
+Contoh uji kasus untuk hitung huruf kecil:
 ```txt
-Input:
-reverse one nine nine nine
+reverse one nine nine nine -> 22
 
-Output:
-Huruf kecil: 22
+reverse 1999 -> 7
+
+Konstruksi KPL -> 9
+
+You're already coding statecharts, they’re just implied. -> 46
+
+eglassick@sanmiguelschools.org -> 28
 ```
 
-Contoh 2 (huruf besar semua):
+Contoh uji kasus untuk "Besarkan" huruf:
 ```txt
-Input:
-reverse one nine nine nine
+Deskripsi program Pada function mulOfArray -> DESKRIPSI PROGRAM PADA FUNCTION MULOFARRAY
 
-Output:
-REVERSE ONE NINE NINE NINE
+THE DEVIL WEARS PRADA 2 -> THE DEVIL WEARS PRADA 2
+
+Write, test, and fix code quickly with GitHub Copilot -> WRITE, TEST, AND FIX CODE QUICKLY WITH GITHUB COPILOT
 ```
 
-Contoh 3 (huruf kecil semua):
+Contoh uji kasus untuk "Kecilkan" huruf:
 ```txt
-Input:
-reverse one nine nine nine
+Deskripsi program Pada function mulOfArray -> deskripsi program pada function mulofarray
 
-Output:
-reverse one nine nine nine
+THE DEVIL WEARS PRADA 2 -> the devil wears prada 2
+
+Write, test, and fix code quickly with GitHub Copilot -> write, test, and fix code quickly with github copilot
 ```
 
 NOTE: Asprak akan mereplikasi hasil tugas teman-teman apakah sesuai dengan harapan DAN apakah output, kode sumber, dan deskripsi sama sesuai.
