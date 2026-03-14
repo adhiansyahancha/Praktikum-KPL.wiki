@@ -4,9 +4,14 @@
 
 Kita bisa menata program komputer memecahkan masalahnya dalam cara tertentu. Modul ini akan menggunakan cara tertentu bernama **otomata (_automata_)**, tetapi lebih akuratnya bernama **pemrograman berbasis otomata** (_automata-based programming_).
 
-Otomata adalah mesin abstrak yang mengurai input ke dalam berbagai keadaan, disebut _state_, tahap demi tahap, hingga sampai pada _state_ yang diinginkan (ata tidak).
+Otomata adalah mesin abstrak yang mengurai input ke dalam berbagai keadaan, disebut _state_, tahap demi tahap, hingga sampai pada _state_ yang diinginkan (atau tidak diinginkan). Dalam konstruksi perangkat luank, kita konkretkan "mesin abstrak" ini sebagai manajemen _state_. Saking abstraknya konsep ini, penerapan bisa beragam dari representasi penyimpanan di HTML hingga manajemen berskala besar yang disimpan di peladen jauh. 
 
-Dalam konstruksi perangkat luank, kita konkretkan "mesin abstrak" ini sebagai manajemen _state_.
+Di satu kasus, manajemen _state_ diterapkan untuk UI, tetapi tidak pada programnya. Di satu kasis, manajemen _state_ diterapkan untuk program, tetapi tidak untuk UI-nya. Meskipun begitu, hampir setiap elemen perangkat lunak menyimpan _state_, dengan sebagian besar dinyatakan [secara implisit](https://statecharts.dev/benefit-explicit.html). Memutar lagu di Spotify bisa dicatat sebagai _state_, entah itu dilakukan di balik layar atau ternyata ada di depan mata.
+
+Beberapa [konsep penting](https://namastedev.com/blog/state-management-strategies-without-frameworks-vanilla-patterns-that-scale/) dalam manajemen _state_ adalah sebagai berikut.
+1. State: Data yang merepresentasikan keadaan program
+2. Action: Interaksi yang mengubah _state_
+3. Store: Tempat di mana _state_ disimpan sebagai titik tunggal kebenaran (_single source of truth_)
 
 ## 4.2 Apa itu _table-driven construction_?
 
@@ -108,7 +113,7 @@ Agar kita bisa menerapkan warna pada seluruh laman, gunakan elemen `<html>`. Kit
 
 Tambahkan `addEventListener` pada tombol masing-masing berjenis `click`. Karena mode gelap ktia ditulis sebagai kelas CSS, kita bisa memanipulasi kelas ke akar dokumen dengan properti bernama [`classList`](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList).
 
-Ada dua metode yang bisa kita gunakan, yaitu `classList.add()` untuk menambah kelas dan `classList.remove()`. Pasangkan `classList` ke DOM akar dokumen dan sesuaikan metodenya untuk masing-masing tombol.
+Ada dua metode yang bisa kita gunakan, yaitu `classList.add()` untuk menambah kelas dan `classList.remove()` untuk menghapus kelas. Pasangkan `classList` ke DOM akar dokumen dan sesuaikan metodenya untuk masing-masing tombol. Logikanya di sini adalah kita hanya memberikan proeprti khusus mode gelap alih-laih sekaligus menyiapkan properti khusus mode terang.
 
 <details>
 
@@ -130,7 +135,7 @@ buttonDarkElement.addEventListener("click", (event) => {
 
 <br>
 
-Manipulasi DOM tersebut merupakan bentuk _state_ yang sangat sederhana [dan implisit](https://statecharts.dev/benefit-explicit.html). Jika kamu perhatikan lebih dalam, elemen `<html>` akan memiliki kelas `dark-mode` ketika mode gelap diaktifkan.
+Jika kamu perhatikan lebih dalam, elemen `<html>` akan memiliki kelas `dark-mode` ketika mode gelap diaktifkan. Inilah salah satu bentuk _state_ yang implisit. _State_-nya ada, tetapi belum ada struktur data yang didedikasikan untuk menangani _state_.
 
 ## 4.4 Tugas Pendahuluan
 
