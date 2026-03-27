@@ -174,4 +174,8 @@ Tambahkan mode sepia dengan ketentuan:
 
 Biarkan form tetap warna putih.
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b949a0bd-a8a4-4cd1-8772-a185eb2a173b" />
+
+> Contoh tampilan
+
 </details>
