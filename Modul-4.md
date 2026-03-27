@@ -165,6 +165,13 @@ Untuk menghapus pinggiran tombol, nyatakan properti `border` untuk tidak ditunju
 
   <summary>Buka untuk melihat</summary>
 
-Ditunggu ya!
+Tambahkan mode sepia dengan ketentuan:
+
+| Elemen | Warna |
+|--|--|
+| Latar belakang | #F4ECD8 |
+| Warna teks | #5B4636 |
+
+Biarkan form tetap warna putih.
 
 </details>
