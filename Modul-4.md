@@ -178,4 +178,8 @@ Biarkan form tetap warna putih.
 
 > Contoh tampilan
 
+Ketentuan lainnya:
+1. Bagian `mode-div` harus menaungi tiga `button`: `light`, `dark`, dan `sepia`
+2. Bisa berpindah _state_ secara mulus: `sepia` menghasilkan `sepia-mode`, `dark` menghasilkan `dark-mode`, dan `light` menghasilkan `light-mode`
+
 </details>
