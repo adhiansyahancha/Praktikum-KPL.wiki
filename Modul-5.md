@@ -168,3 +168,43 @@ hitung(str, "huruf"); // Tidak terjadi apa-apa
 ```
 
 </details>
+
+## 5.6 Tugas Mandiri
+
+<details>
+
+  <summary>Buka untuk melihat</summary>
+
+Diberkan program ```index.js``` seperti ini:
+```javascript
+// Tambah JSDoc di sini
+function zzzzOrNum(value) {
+    // Ubah kode di sini
+}
+
+// Tambah JSDOC di sini
+function fizzBuzz(sequence) {
+    // Ubah kode di sini
+
+    const newSequence = sequence.map((e) => zzzzOrNum(e));
+
+    return newSequence;
+}
+
+module.exports = {
+    fizzBuzz: fizzBuzz,
+    zzzzOrNum: zzzzOrNum,
+};
+```
+
+Aturan FizzBuzz kali ini adalah:
+1. Fungsi `fizzBuzz` hanya menerima larik yang semua elemennya terdiri dari bilangan bulat dan mengeluarkan larik pula yang bisa jadi bercampur string dan bilangan
+2. Fungsi `zzzzOrNum` hanya menerima sebuah data tunggal berupa bilangan bulat dan mengembalikan "Fizz", "FizzBuzz", "Buzz", atau bilanga bulat sesuai logikanya
+3. Kedua fungsi harus ada dan harus disertai JSDoc sesuai tipe data yang disiratkan dari no. 1, no. 2, dan perilaku yang diharapkan di bawah
+4. `fizzBuzz` harus menggunakan fungsi `zzzzOrNum` di dalamnya
+
+Gunakan [konfigurasi ini](https://github.com/adhiansyahancha/Praktikum-KPL/blob/main/05_Generics/tsconfig.json) untuk `tsconfig.json` dan [test.js](https://github.com/adhiansyahancha/Praktikum-KPL/blob/main/05_Generics/test.js) ini untuk menguji kode yang kamu buat. 
+
+Jika ada kendala atau kejanggalan, hubungi segara ya.
+
+</details>
