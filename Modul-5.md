@@ -175,7 +175,7 @@ hitung(str, "huruf"); // Tidak terjadi apa-apa
 
   <summary>Buka untuk melihat</summary>
 
-Diberkan program ```index.js``` seperti ini:
+Diberikan program ```index.js``` seperti ini:
 ```javascript
 // Tambah JSDoc di sini
 function zzzzOrNum(value) {
