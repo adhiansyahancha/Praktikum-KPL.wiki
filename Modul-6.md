@@ -17,7 +17,7 @@ Prinsip dasar DbC adalah adanya "kontrak" dalam pengembangan perangkat lunak. Me
 
 Kontrak dalam DbC bisa dilakukan dengan tiga cara: prakondisi, pascakondisi, dan invariansi. Asersi (_assertion_) juga masuk dalam ide DbC.
 
-Perlu diketahui bahwa DbC tidak begitu luas diterapkan (lihat [§6.1.4]()) sehingga sangat tidak biasa untuk menerapkan DbC pada JavaScript. JavaScript tidak memiliki dukungan DbC yang bagus, tetapi juga berlaku demikian bagi bahasa pemrograman populer lainnya.
+Perlu diketahui bahwa DbC tidak begitu luas diterapkan (lihat [§6.1.4](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-6#614-tidak-begitu-luas-penggunaannya)) sehingga sangat tidak biasa untuk menerapkan DbC pada JavaScript. JavaScript tidak memiliki dukungan DbC yang bagus, tetapi juga berlaku demikian bagi bahasa pemrograman populer lainnya.
 
 > Dalam modul Konstruksi Perangkat Lunak asli, bahasa pemrograman C# memiliki fitur _design-by-contract_ bawaan bernama "Code Contracts", tetapi [sejak 2018](https://github.com/dotnet/docs/issues/6361) fitur ini telah ditinggalkan.
 
