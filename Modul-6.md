@@ -155,3 +155,29 @@ try {
 Menurutmu, kapankah kita saatnya menggunakan asersi atau eksepsi untuk fungsi seperti ini di atas? Apakah kita harus sepenuhnya asersi, atau sepenuhnya eksepsi? Lakukan riset dan berikan jawabannya dalam bentuk esai minimal 300 kata.
 
 </details>
+
+## 6.4 Tugas Mandiri
+<details>
+
+  <summary>Buka untuk melihat</summary>
+
+Lindungi kode ini dari bilangan-bilangan "fizz buzz"!
+
+Tugasmu adalah membuat fungsi yang menolak bilangan-bilangan kelipatan 3, 5, atau 15, menerima bilangan-bilangan bukan "fizz buzz", dan melempar yang bukan bilangan bulat.
+
+```javascript
+function is_not_fizzbuzz(number) {
+  // TODO
+}
+
+console.log(is_not_fizzbuzz(1)) // true
+console.log(is_not_fizzbuzz(3)) // false
+console.log(is_not_fizzbuzz(5)) // false
+console.log(is_not_fizzbuzz(30)) // false
+console.log(is_not_fizzbuzz(7)) // true
+console.log(is_not_fizzbuzz(null)) // Lempar TypeError
+console.log(is_not_fizzbuzz(NaN)) // Lempar TypeError
+console.log(is_not_fizzbuzz(Infinity)) // Lempar TypeError
+```
+
+</details>
