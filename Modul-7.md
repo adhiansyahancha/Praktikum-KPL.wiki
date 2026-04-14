@@ -149,7 +149,17 @@ function toNumberArray(number) {
 console.log(toNumberArray("1, 2")) // [1, 2]
 console.log(toNumberArray(["1", "2"])) // [1, 2]
 console.log(toNumberArray(" 11,55,33   ")) // [11, 55, 33]
-console.log(toNumberArray(["0.2", "-11", "abc23"]) // [0.2, -11]
+console.log(toNumberArray(["0.2", "-11", "abc23"])) // [0.2, -11]
 ```
+
+</details>
+
+## 7.5 Tugas Mandiri
+<details>
+
+  <summary>Buka untuk melihat</summary>
+
+  Sensorkan kata-kata sensitif!
+
 
 </details>
