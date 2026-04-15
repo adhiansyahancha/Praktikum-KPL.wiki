@@ -16,7 +16,7 @@ Ada [tiga cara praktis](https://tomassetti.me/parsing-in-javascript/) kalau kita
 
 - pakai pustaka pengurai yang mendukung bahasa JavaScript
 - buat pengurai sendiri sesuai keperluan
-- menggunakan alat khusus utnuk membuat pengurai (seperti [ANTLR](https://www.antlr.org/))
+- menggunakan alat khusus untuk membuat pengurai (seperti [ANTLR](https://www.antlr.org/))
 
 ## 7.2 Penguraian teks
 
@@ -159,7 +159,26 @@ console.log(toNumberArray(["0.2", "-11", "abc23"])) // [0.2, -11]
 
   <summary>Buka untuk melihat</summary>
 
-  Sensorkan kata-kata sensitif!
+  <!-- Uraikan robot!
+
+  Tugas pada kesempatan kali ini adalah membuat fungsi yang menguraikan `robots.txt` menjadi POJO (_plain old JavaScript object_). Spesifikasi objeknya ada di bawah berikut.
+
+  ```javascript
+  {
+    "User-agent": {
+      "Allow": [],
+      "Disallow": [],
+      "Sitemap": ""
+    }
+  }
+  ```
+
+  1. `User-agent` adalah nama robot perayapnya
+  2. `Allow` adalah daftar halaman-halaman yang boleh dirayap
+  3. `Disallow` adalah daftar halaman-halaman yang tidak boleh dirayap
+  4. `Sitemap` adalah sebuah pranala yang menunjuk pada "denah" situs web (biasanya berformat XML)
+
+  Beberapa atuan  -->
 
 
 </details>
