@@ -25,7 +25,7 @@ JavaScript memiliki berbagai fitur untuk mendukung penguraian teks. Fitur bawaan
 ### 7.2.1 Metode pengambilan
 | Metode | Kegunaan |
 |-|-|
-| `charAt(indeks)` | mengetahui posisi indeks dari sebuah karakter |
+| `charAt(indeks)` | mengambil karakter dnegan indeks |
 | `slice(mulai, akhir)` | mengambil potongan string berdasarkan indeks |
 | `substring(mulai, akhir)` | mengambil potongan string, mirip `slice` |
 
@@ -42,7 +42,7 @@ console.log(str.substring(3, 1)); // "PL"
 | Metode | Kegunaan |
 |-|-|
 | `indexOf(substring)` | mencari posisi indeks (pertama) dari substring yang dicari |
-| `includes(substring)` | memastukan apakah substring yang dicari ada atau tidak |
+| `includes(substring)` | memastikan apakah substring yang dicari ada atau tidak |
 | `startsWith(substring)` | memastikan apakah substring yang dicari ada di depan atau tidak |
 | `endsWith(sbustring)` | memastikan apakah substring yang dicari ada di belakang atau tidak |
 | `search(regex)` | mencari posisi indeks dari string yang ingin dicari menggunakan _regex_ |
@@ -67,7 +67,7 @@ console.log(`Posisi yang dicari ada dimulai dari ${carian}`);
 |-|-|
 | `split(pemisah)` | membagi string menjadi larik berelemen berdasarkan pemisah |
 | `trim()` | membersihkan spasi kosong di string (depan dan belakangnya) |
-| `replace(str_lama, str_baru)` | mengganti sbustring lama dengan yang baru |
+| `replace(str_lama, str_baru)` | mengganti substring lama dengan yang baru |
 | `toLowerCase()` dan `toUpperCase()` | mengubah besar kecil huruf |
 
 Contoh penggunaannya ada di bawah berikut.
@@ -110,7 +110,7 @@ const str = " KPL-08-08 ";
 const kriteria = /-/g;
 
 const coba = kriteria.test(str); // true
-const rincian = kriteria.exec(str); // ["-"]
+const rincian = kriteria.exec(str); // ["-", '-', index: 3, input: ... ]
 ```
 
 ## 7.3 Penguraian JSON
