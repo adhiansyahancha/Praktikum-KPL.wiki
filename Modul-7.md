@@ -159,26 +159,36 @@ console.log(toNumberArray(["0.2", "-11", "abc23"])) // [0.2, -11]
 
   <summary>Buka untuk melihat</summary>
 
-  <!-- Uraikan robot!
+  Uraikan robot!
 
-  Tugas pada kesempatan kali ini adalah membuat fungsi yang menguraikan `robots.txt` menjadi POJO (_plain old JavaScript object_). Spesifikasi objeknya ada di bawah berikut.
-
-  ```javascript
-  {
-    "User-agent": {
-      "Allow": [],
-      "Disallow": [],
-      "Sitemap": ""
-    }
-  }
-  ```
-
+  Tugas pada kesempatan kali ini adalah membuat fungsi yang menguraikan isi `robots.txt` menjadi POJO (_plain old JavaScript object_). Empat properti yang perlu diuraikan dijabarkan di bawah berikut.
   1. `User-agent` adalah nama robot perayapnya
   2. `Allow` adalah daftar halaman-halaman yang boleh dirayap
   3. `Disallow` adalah daftar halaman-halaman yang tidak boleh dirayap
   4. `Sitemap` adalah sebuah pranala yang menunjuk pada "denah" situs web (biasanya berformat XML)
 
-  Beberapa atuan  -->
+  Kamu akan mengerjakannya di dalam sebuah fungsi bernama `parseRobots` di `index.js` dan. Buka [direktori 07 di sini](https://github.com/adhiansyahancha/Praktikum-KPL/tree/242093e7173cc7885bb362e9dbe0e01b50d59bdc/07_Grammar_Based_Text_Processing) untuk mengunduh berkas yang dimaksud, berkas-berikas `robots.txt` di dalam direktori `daftar`, dan berkas pengujiannya yaitu `test.js`.
+
+  Jadi, strukturnya harus seperti ini:
+  ```txt
+  |   index.js
+  |   structure.d.ts // Opsional mau ada atau tidak
+  |   test.js
+  \---daftar
+          brave.txt
+          kemenag.txt
+          lazada.txt
+          mikrotik.txt
+          nikkei.txt
+          openai.txt
+  ```
+  
+  Agar kode yang kamu tulis di `index.js` bekerja atau tidak, jalankan `test.js`. Jika kamu membuat proyek Node (yang ada `package.json`), pastikan untuk membuat impor menjadi CommonJS dengan `type: commonjs`.
+
+  Beberapa petunjuk:
+  1. Manajemen _state_ akan membantu
+  2. Nilai tambah jika kamu bisa mendeskripsikannya secara _code tracing_
+  3. Tidak perlu mengurai berkas TXT, itu sudah dilakukan di `test.js`
 
 
 </details>
