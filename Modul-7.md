@@ -188,7 +188,8 @@ console.log(toNumberArray(["0.2", "-11", "abc23"])) // [0.2, -11]
   Beberapa petunjuk:
   1. Manajemen _state_ akan membantu
   2. Nilai tambah jika kamu bisa mendeskripsikannya secara _code tracing_
-  3. Tidak perlu mengurai berkas TXT, itu sudah dilakukan di `test.js`
+  3. Tidak perlu program untuk membaca TXT, itu sudah dilakukan oleh `test.js`
+  4. Hubungi asprak jika ada kendala atau kesalahan
 
 
 </details>
