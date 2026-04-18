@@ -40,6 +40,32 @@ Beberapa properti pendukungnya adalah:
 
 ### 8.1.2 process.env
 
+`process.env` adalah objek global Node.js yang menyediakan akses ke variabel lingkungan dari proses yang dijalankan. Propertinya bisa kita atura sebanyak mungkin sesuai keperluan. Beberapa yang umum digunakan adalah:
+
+1. `NODE_ENV`: Menunjukkan apakah aplikasi ada di tahap produksi atau pengembangan.
+2. `PORT`: Menetapkan _port_ mana yang ingin digunakan.
+3. `DATABASE_URL`: Menyimpan data untuk mengakses basis data internal.
+4. `API_KEY`: Menyimpan kunci API.
+5. `SECRET`: Menyimpan token atau kunci rahasia.
+
+Contoh:
+```javascript
+const environment = process.env.NODE_ENV;
+console.log(`Fase: ${environment}`);
+```
+
+Kamu jalankan dengan (Windows):
+```cmd
+set NODE_ENV=production && node index.js
+```
+
+Hasilnya:
+```text
+Fase: production
+```
+
+Umumnya kamu tidak menyimpan variabel dengan perintah seperti di atas. Simpanlah variabel dalam berkas bernama `.env` dan gunakan pustaka `dotenv` untuk memuatnya ke aplikasi.
+
 ## 8.2 Internationalization (i18n)
 
 Internasionalisasi adalah proses menyesuaikan perangkat lunak agar bisa digunakan untuk berbagai bahasa dan wilayah.
@@ -78,13 +104,13 @@ console.log(formatter.format(angka));
 
   <summary>Buka untuk melihat</summary>
 
-Tampilkan tanggal sekarang dengan format seperti ini: **Sabtu, 18 April 2026**. 
+Tampilkan tanggal sekarang dengan format seperti ini: 
+```text
+Sabtu, 18 April 2026
+``` 
 
-Nilai waktu tidak harus sama, asalkan formatnya benar dan bisa tampil di komputer terpisah pada waktu tertentu.
+Nilai waktu tidak harus sama, asalkan formatnya benar dan bisa tampil di komputer terpisah pada waktu tertentu. Gunakan `Intl.DateTimeFormat` (bukan string manual).
 
-**Beberapa aturan:**
-- Gunakan `Intl.DateTimeFormat` (bukan string manual).
-- Pastikan zona waktu diatur ke `Asia/Jakarta`.
 
 </details>
 
