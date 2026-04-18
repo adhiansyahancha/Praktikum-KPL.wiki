@@ -1,0 +1,100 @@
+# Runtime Configuration dan Internationalization
+
+| Properti | Nama |
+|--|--|
+| Nama repositori | `08_Runtime_Configuration_dan_Internationalization` |
+| Tugas Pendahuluan | `TP_08`|
+| Tugas Mandiri | `TM_08` |
+
+## 8.1 Runtime Configuration
+
+_Runtime configuration_ adalah pengaturan-pengaturan yang kita buat di luar aplikasi untuk menentukan bagaimana aplikasi berinteraksi dengan lingkungannya (_runtime_). Tujuannya adalah agar lingkungannya tahu apa keperluan khusus aplikasi itu.
+
+### 8.1.1 package.json
+
+`package.json` adalah berkas penting dalam proyek Node.js yang memuat informasi dasar seperti isinya, strukturnya, dan dependensinya. Umumnya, isi berkasnya seperti ini:
+```json
+{
+  "name": "praktik",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
+```
+
+Berkas ini harus memiliki dua properti yang diperlukan, yaitu `name` dan `version`. Selebihnya bisa ada atau tidak ada (opsional).
+
+Beberapa properti pendukungnya adalah:
+
+1. `author`: Properti ini menunjukkan siapa pengembang proyeknya. Nama akan ditampilkan jika berupa string atau objek (jika lebih dari satu).
+2. `description`: Properti ini memberikan gambaran singkat tentang proyek.
+3. `license`: Properti ini  menguraikan ketentuan lisensi rilis proyek.
+4. `keyword`: Properti ini adalah serangkaian kata-kata yang membantu pengguna menemukan proyek dengan mudah. Selalu berbentuk larik.
+5. `scripts`: Properti ini menyimpan perintah-perintah baris (baik yang bisa dikenal Node maupun Windows)
+6. `main`: Properti ini menyimpan berkas JS apa yang menjadi "pintu masuk"-nya jika diimpor
+
+### 8.1.2 process.env
+
+## 8.2 Internationalization (i18n)
+
+Internasionalisasi adalah proses menyesuaikan perangkat lunak agar bisa digunakan untuk berbagai bahasa dan wilayah.
+
+### 8.2.1 Intl
+`Intl` adalah objek bawaan JavaScript untuk internasionalisasi. Beberapa metode yang tersedia adalah:
+
+| Fitur Inti | Deskripsi |
+| :--- | :--- |
+| **Intl.DateTimeFormat** | Memformat tanggal dan waktu sesuai dengan bahasa dan wilayah tertentu |
+| **Intl.NumberFormat** | Memformat angka, termasuk mata uang, persen, dan satuan pengukuran. |
+| **Intl.RelativeTimeFormat** | Memformat waktu relatif menjadi bahasa manusia (contoh: "besok", "3 menit yang lalu"). |
+| **Intl.Collator** | Membandingkan dan mengurutkan string berdasarkan aturan tiap bahasa. |
+| **Intl.DisplayNames** | Mengambil nama tampilan standar untuk bahasa, negara, dan mata uang. |
+| **Intl.PluralRules** | Menentukan aturan bentuk jamak berdasarkan angka yang dimasukkan. |
+| **Intl.Segmenter** | Membagi teks menjadi unit-unit bermakna seperti kata, kalimat, atau karakter. |
+| **Intl.Locale** | Objek untuk memanipulasi dan mengidentifikasi rincian lokal (bahasa, kalender, sistem angka). |
+
+Contoh:
+```javascript
+const angka = 19000000;
+
+const formatter = new Intl.NumberFormat('id-ID', {
+  notation: 'compact',
+  compactDisplay: 'long'
+});
+
+console.log(formatter.format(angka)); 
+// 19 juta
+```
+
+
+## 8.3 Tugas Pendahuluan
+
+<details>
+
+  <summary>Buka untuk melihat</summary>
+
+### 5. Custom Date Formatting (Level: Intermediate)
+Tampilkan tanggal sekarang dengan format seperti ini: **Sabtu, 18 April 2026**. 
+
+Nilai waktu tidak harus sama, asalkan formatnya benar dan bisa tampil di komputer terpisah pada waktu tertentu.
+
+**Beberapa aturan:**
+- Gunakan `Intl.DateTimeFormat` (bukan string manual).
+- Pastikan zona waktu diatur ke `Asia/Jakarta`.
+
+</details>
+
+## 8.4 Tugas Mandiri
+
+<details>
+
+  <summary>Buka untuk melihat</summary>
+
+Segara menyusul!
+
+</details>

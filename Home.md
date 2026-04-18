@@ -7,5 +7,5 @@
 5. Modul 5: [Generics](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-5)
 6. Modul 6: [Design By Contract dan Defensive Programming](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-6)
 7. Modul 7: [Grammar-based Input Processing](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-7)
-8. Modul 8: Runtime Configuration dan Internationalization
+8. Modul 8: [Runtime Configuration dan Internationalization](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-8)
 9. Modul 9: API Design dan Konstruksi Menggunakan Swagger
