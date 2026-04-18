@@ -78,7 +78,6 @@ console.log(formatter.format(angka));
 
   <summary>Buka untuk melihat</summary>
 
-### 5. Custom Date Formatting (Level: Intermediate)
 Tampilkan tanggal sekarang dengan format seperti ini: **Sabtu, 18 April 2026**. 
 
 Nilai waktu tidak harus sama, asalkan formatnya benar dan bisa tampil di komputer terpisah pada waktu tertentu.
