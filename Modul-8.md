@@ -122,7 +122,7 @@ Nilai waktu tidak harus sama, asalkan formatnya benar dan bisa tampil di kompute
 
 Waktunya menukar uang!
 
-Pada tugas ini kamu akan membuat program yang menampilkan kurs rupiah terhadap renminbi luar Tiongkok (CNH) dan euro (EUR). Gunakan [link API ini](https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/idr.json) untuk mengambil data.
+Pada tugas ini kamu akan membuat program yang menampilkan kurs rupiah (IDR) terhadap renminbi luar Tiongkok (CNH) dan euro (EUR). Gunakan [link API ini](https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/idr.json) untuk mengambil data.
 
 Tantangan
 
@@ -135,5 +135,7 @@ Tantangan
 Lalu pastikan outputnya tampak seperti di bawah ini.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/7929ae29-a1f7-46dd-8555-d804d80604a9" />
+
+Ujilah dengan Rp25000, Rp50000, dan Rp100000.
 
 </details>
