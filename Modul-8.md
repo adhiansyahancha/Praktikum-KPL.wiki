@@ -120,6 +120,15 @@ Nilai waktu tidak harus sama, asalkan formatnya benar dan bisa tampil di kompute
 
   <summary>Buka untuk melihat</summary>
 
-Segara menyusul!
+Waktunya menukar uang!
+
+Pada tugas ini kamu akan membuat program yang menampilkan kurs rupiah terhadap renminbi luar Tiongkok (CNH) dan euro (EUR). Gunakan [link API ini](https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/idr.json) untuk mengambil data.
+
+Tantangan
+
+1. Simpanlah URL API ke dalam `.env` sebagai `BASE_API`
+2. Gunakan `Intl` untuk memformat nilai mata uang dan sesuaikan dengan asal setempatnya.
+
+Outpunya harus seperti di bawah ini.
 
 </details>
