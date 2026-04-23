@@ -127,8 +127,13 @@ Pada tugas ini kamu akan membuat program yang menampilkan kurs rupiah terhadap r
 Tantangan
 
 1. Simpanlah URL API ke dalam `.env` sebagai `BASE_API`
-2. Gunakan `Intl` untuk memformat nilai mata uang dan sesuaikan dengan asal setempatnya.
+2. Gunakan `Intl` untuk memformat nilai mata uang dan waktu kamu mengambil data kurs.
+3. Hapus pesan promosi `dotenv`
 
-Outpunya harus seperti di bawah ini.
+   <img width="500" alt="image" src="https://github.com/user-attachments/assets/475e2015-233d-44d6-948e-979580769db9" />
+
+Lalu pastikan outputnya tampak seperti di bawah ini.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/7929ae29-a1f7-46dd-8555-d804d80604a9" />
 
 </details>
