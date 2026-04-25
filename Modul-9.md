@@ -60,6 +60,10 @@ Terakhir, jalankan apliaksi dengan perintah di bawah ini.
 node index.js
 ```
 
+Akses dengan `localhost:3000` dan hasilnya akan tampak seperti di bawah ini.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/984690cd-9c71-4ae1-881f-26f09e3a6d38" />
+
 #### 9.2.2 Mendokumentasikan API
 
 Pertama, buatlah berkas bernama `swagger.js`. Ini akan menjadi berkas konfigurasi untuk mendokumentasikan API kita.
@@ -147,6 +151,14 @@ app.get('/menu/:category', (req, res) => {
 }
 ```
 
+Ketika kita buka _endpoint_ `GET /menu/bakmi`, munculnya akan seperti di bawah ini.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/70c322ec-59c9-42aa-9b33-b7645020c2d9" />
+
+Ketika kita buka _endpoint_ `GET /docs`, muncul dokumentasi OpenAPI.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ecf65d80-a361-4d2e-8840-eeb2f8adb35f" />
+
 ## 9.3 Tugas Pendahuluan
 
 <details>
@@ -154,6 +166,14 @@ app.get('/menu/:category', (req, res) => {
   <summary>Buka untuk melihat</summary>
 
 Buatlah satu _endpoint_ lagi beserta dokumentasi OpenAPI-nya, yaitu `GET /menu` yang menampilkan daftar semua nama kategori menu yang ada.
+
+Dokumentasi:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/12107041-4c9e-4f1d-bd7f-564718542ed1" />
+
+Hasil `GET`:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/98a7cf9f-96a9-48c7-bc89-ad82f8293a0c" />
 
 </details>
 
