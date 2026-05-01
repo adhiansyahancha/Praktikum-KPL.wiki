@@ -183,6 +183,44 @@ Hasil `GET`:
 
   <summary>Buka untuk melihat</summary>
 
-Akan segara menyusul!
+Mari kita main tebak-tebakan angka acak!
+
+Tugasmu adalah membuat API yang terdiri dari satu endpoint saja, yaitu `POST /`. Ketika kita melakkukan `POST`, formatnya adalah seperti di bawah ini.
+
+```json
+{
+  "nama": "Hamid",
+  "tebakan": 24
+}
+```
+
+Jika tebakan benar.
+```json
+{
+    "jawaban": "Benar sekali! Tebakannya adalah 24."
+}
+```
+
+Jika tebakan terlalu tinggi.
+```json
+{
+    "jawaban": "Tebakanmu terlalu tinggi!"
+}
+```
+
+Jika tebakan terlalu rendah.
+```json
+{
+    "jawaban": "Tebakanmu terlalu rendah!"
+}
+```
+
+Beberapa aturan:
+1. Angka acak yang dihasilkan harus tetap dan tidak boleh berubah setiap kali permintaan API dilakukan, tetapi boleh berubah setiap harinya atau dibuat tetap selamanya
+2. Rentang harus di antara 1-100
+3. Nama harus sensitif terhadap besar kecil huruf (mis. `hamid` dan `Hamid` akan menghasilkan angka acak yang berbeda)
+4. Tidak menggunakan pustaka apapun, murni mengandalkan nama dan tebakan
+
+Penjelasan untuk nomor 1: Jika namanya `Hamid`, ia akan diharapkan tetap pada nilai tebakan `24` mau kamu melakukan 100 kali permintaan. Tidak ada jawaban benar di sini (`Hamid` tidak harus `24`, bebas mau dibuat acak seperti apa yang penting harus tetap).
 
 </details>
