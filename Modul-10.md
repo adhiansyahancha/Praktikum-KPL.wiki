@@ -14,11 +14,73 @@ Pustaka, [pada umumnya](https://softwareengineering.stackexchange.com/a/362681),
 
 Pustaka bisa saja memiliki ribuan baris kode, yang tentunya tidak membantu jika langsung dimasukkan ke dalam aplikasi yang memerlukannya (pemeliharaannya bisa jadi ribet). Karena itu, pustaka menyediakan API (ingat `export/import`? Cukup pakai fungsinya saja).
 
-### 10.2 Membuat pustaka
+## 10.2 Membuat pustaka
 
-Dalam materi ini, kita akan praktik langsung membuat API sederhana dan mendokumentasikannya secara otomatis dengan OpenAPI Swagger.
+Salah satu ciri umum dari pustaka adalah kodenya ditempatkan di direktori yang terpisah, tidak terhubung langsung dengan aplikasi utama.
 
+Pertama, buatlah proyek Node.js baru. Direktori bebas ditaruh sesuai keinginan. `npm init -y` akan langsung membuat proyek tanpa basa-basi. Kita akan membuat pustaka untuk menentukan apakah data yang dimasukkan adalah string.
 
+```txt
+|   index.js
+|   package.json
+```
+
+Mari kita tulis langsung pada `index.js`.
+
+```javascript
+export function adalahString(str) {
+  return typeof str === 'string';
+}
+```
+
+Jangan lupa untuk menambahkan properti `type` dan `main` (dengan nilai `index.js`) pada `package.json`.
+
+```json
+{
+  "name": "adalah-string",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Adhiansyah Ancha",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
+```
+
+Kamu bisa menginstalnya secara lokal dengan perintah seperti kita menginstalnya, yaitu `npm install /adalah-string` dengan menyebutkan direktori tempat kita membuat pustakanya.
+
+## 10.3 Pola ekspor impor modul
+
+Sebelum ESM diperkenalkan pada 2015, pola ekspor impor modul JavaScript yang umum digunakan adalah CommonJS (CJS). Ini adalah sistem modul yang dikembangkan oleh Kevin Dangoor pada 2009. Berkat CJS, `npm` mulai digunakan secara luas dan mendorong adopsi sistem modul untuk pertama kalinya.
+
+Sistem CJS bentuknya seperti di bawah ini.
+```javascript
+const add = require('random-functions-library');
+
+const sum = add(1, 9);
+```
+
+Satu kelemahan terbesarnya adalah dia berjalan secara sinkron, yang merupakan kabar buruk bagi perangkat lunak JS yang ingin dijalankan di peramban web. ESM hadir menyelesaikan masalah ini.
+
+Ini adalah ESM.
+```javascript
+import { add } from 'random-functions-library';
+
+const sum = add(1, 9);
+```
+
+Agar ESM bisa dijalankan dalam peramban web, kita harus melakukan salah satu pengaturan, yaitu 1) tambahkan `"type": "module"` ke `package.json` atau 2) ganti format berkas menjadi `.mjs`.
+
+Perlu diketahui bahwa menjalankan berkas JS yang menggunakan ESM, kita harus menggunakan _web server_ (artinya situs web harus dijalankan dari _server_) karena ESM diperiksa keamanannya oleh peramban web melalui CORS (_cross-origin resource sharing_).
+
+Sebelum CJS pun dikenal, kode JavaScript bisa diimpor tanpa sistem modul dengan elemen HTML `<script>` dan ditaruh di bawah.
+
+```html
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> 
+```
 
 ## 10.3 Tugas Pendahuluan
 
@@ -26,7 +88,12 @@ Dalam materi ini, kita akan praktik langsung membuat API sederhana dan mendokume
 
   <summary>Buka untuk melihat</summary>
 
-Ditunggu!
+Buatlah pustaka JavaScript yang menyediakan utilitas berupa dua fungsi yang menghitung jumlah huruf dan jumlah kata.
+
+Kriteria:
+1. Hanya alfabet A hingga Z yang dihitung (besar dan kecil)
+2. Spasi tidak dihitung
+3. Pustaka bisa diimpor
 
 </details>
 
