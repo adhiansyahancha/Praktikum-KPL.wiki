@@ -177,7 +177,7 @@ console.log("Total:", jumlahkan(harga, tax))
 
 Ketiak kamu jalankan berkas ini sebagai modul `src` HTML dan membuak konsol, _Debugger_ akan otomatis menyala.
 
-# 11.4 Tugas Pendahuluan
+# 12.4 Tugas Pendahuluan
 
 <details>
 
@@ -217,4 +217,10 @@ main();
 
 # 12.5 Tugas Mandiri
 
+<details>
+
+  <summary>Buka untuk melihat</summary>
+
 Ditunggu ya!
+
+</details>
