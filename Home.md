@@ -12,3 +12,4 @@
 10. Modul 10: [Library Construction](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-10)
 11. Modul 11: [Penilaian Tugas Besar CLO2](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-11)
 12. Modul 12: [Performance Analysis, Unit Testing, dan Debugging](https://github.com/adhiansyahancha/Praktikum-KPL/wiki/Modul-12)
+13. Modul 13: Design Pattern Implementation

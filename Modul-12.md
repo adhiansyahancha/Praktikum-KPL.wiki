@@ -82,7 +82,7 @@ Statistical profiling result from isolate-0000023A3DCE1000-18400-v8.log, (716 ti
 
  [Bottom up (heavy) profile]:
   Note: percentage shows a share of a particular caller in the total
-  amount of its parent calls.
+  jumlah of its parent calls.
   Callers occupying less than 1.0% are not shown.
 
    ticks parent  name
@@ -221,6 +221,34 @@ main();
 
   <summary>Buka untuk melihat</summary>
 
-Ditunggu ya!
+Tambah dan tambah!
+
+Fungsi di bawah ini melakukan penjumlaha pada penghitung (_counter_), yang sesederhana menambahk jumlah jika kamu menekan tombol.
+
+`hitung.js`
+```javascript
+function tambahPengitung(terkini, jumlah) {
+  terkini = terkini + jumlah;
+  return terkini;
+}
+```
+
+`hitung.test.js`
+```javascript
+import { test } from 'node:test';
+import assert from 'node:assert';
+import { tambahPengitung } from './hitung.js';
+
+test('5 tambah 3 sama dengan 8', () => {
+  assert.strictEqual(tambahPengitung(5, 3), 8);
+});
+
+test('0 tambah 10 sama dengan 10', () => {
+  assert.strictEqual(tambahPengitung(0, 10), 10);
+});
+
+```
+
+Bisakah kamu tunjukkan apakah kode sudah benar atau bagian mana yang perlu diperbaiki beserta alasannya?
 
 </details>
