@@ -29,7 +29,7 @@ Apa saja _pattern_ yang dibukukan? Ada banyak.
 |||State|
 |||Template Method|
 
-Dalam modul ini kita akan mengenal beberapa saja, yaitu Singleton, Observer, Factory, dan MVC. Jika ini lihat penjelasan yang gampang, cek [Design Patterns for Humans](https://github.com/nilbuild/design-patterns-for-humans) di bawah CC BY 4.0. Beberapa konsep ini diadaptasikan dari sumber tersebut.
+Dalam modul ini kita akan mengenal beberapa saja, yaitu Singleton, Observer, dan MVC. Jika ini lihat penjelasan yang gampang, cek [Design Patterns for Humans](https://github.com/nilbuild/design-patterns-for-humans) di bawah CC BY 4.0. Beberapa konsep ini diadaptasikan dari sumber tersebut.
 
 ### 13.1.1 Singleton
 
@@ -145,11 +145,9 @@ subject.notify();
 // Mark Zuckerberg sudah diberi tahu.
 ```
 
-### 13.1.3 Factory
+### 13.1.3 MVC
 
-### 13.1.X MVC
-
-MVC adalah _model-view-controller_. Model adalah data perangkat lunakmu, View adalah penampilan datamu, dan Controller adalah logikanya.
+MVC adalah _model-view-controller_. Model adalah data perangkat lunakmu, View adalah penampilan datamu, dan Controller adalah logikanya. Cara terbaik untuk memahami MVC adalah dengan langsung menggunakan pustaka JavaScript yang mengadopsi desain ini.
 
 # 13.2 Tugas Pendahuluan
 
