@@ -165,6 +165,6 @@ Bukalah repostori kode tugas besarmu dan carilah satu saja _design pattern_ yang
 
   <summary>Buka untuk melihat</summary>
 
-Ditunggu ya!
+Jelaskan dengan kemampuanmu apa itu _event delegation_ dalam _design pattern_ JavaScript. Tidak ada batas bobot kata dalam menjawab tugas ini, tetapi penilaian akan bergantung dari _sepaham_ apa dan _sebagus_ apa kamu menyajikan jawabanmu. 
 
 </details>
