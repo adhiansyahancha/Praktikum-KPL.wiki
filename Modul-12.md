@@ -12,7 +12,7 @@ _Performance analysis_ adalah kegiatan melihat bagaimana sebuah program berjalan
 
 Mengapa perlu telaah? Jika perangkat lunak yang kita kembangkan memiliki masalah performa, ini akan berdampak pada produktivitas penggunanya yang mengharapkan sistem perangkat lunak untuk lebih efisien dan efektif dari awal, dan jika tidak segera diatasi perangkat lunak dan pengembangnya bisa jadi menyandang reputasi buruk.
 
-## 12.1.1 Software Profiling
+### 12.1.1 Software Profiling
 
 _Software profiling_ adalah teknik menelaah program saat dijalankan untuk mengetahui bagian kode yang paling banyak menghabiskan waktu, memori, atau sumber daya lainnya (mis. operasi input dan output yang dilakukan). Node.js memiliki _profiler_ bawaan yang bisa kamu gunakan.
 
@@ -120,7 +120,7 @@ Statistical profiling result from isolate-0000023A3DCE1000-18400-v8.log, (716 ti
 
 Kalau kamu lihat `Summary`, sebagian besar (97%) waktu eksekusi dihabiskan dalam _shared library_, sementara sebagian kecil (15%) dihabiskan dalam _garbage collector_.
 
-# 12.2 Unit Test
+## 12.2 Unit Test
 
 _Unit test_ adalah pengujian pada unit-unit dasar kode (biasanya fungsi, tetapi juga bisa kelas atau lainnya). Sejak Node.js v18, kamu bisa menggunakan API bawaan untuk pengujiannya tanpa perlu memasang pustaka pihak ketiga.
 
@@ -152,7 +152,7 @@ Untuk menjalankannya cukup dengan ketik perintah `node --test`. Perintah ini aka
 | `assert.equal(actual, expected)` | Pastikan sama tanpa pengetatan (==) | `assert.equal(1, '1')` |
 | `assert.notEqual(actual, expected)` | Pastikan tidak sama tanpa pengetatan (!=) | `assert.notEqual(1, 2)` |
 
-# 12.3 Debugging
+## 12.3 Debugging
 
 Peramban web modern memiliki fitur _debugger_ yang canggih.
 
@@ -177,7 +177,7 @@ console.log("Total:", jumlahkan(harga, tax))
 
 Ketiak kamu jalankan berkas ini sebagai modul `src` HTML dan membuak konsol, _Debugger_ akan otomatis menyala.
 
-# 12.4 Tugas Pendahuluan
+## 12.4 Tugas Pendahuluan
 
 <details>
 
@@ -215,7 +215,7 @@ main();
 
 </details>
 
-# 12.5 Tugas Mandiri
+## 12.5 Tugas Mandiri
 
 <details>
 

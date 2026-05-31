@@ -149,7 +149,7 @@ subject.notify();
 
 MVC adalah _model-view-controller_. Model adalah data perangkat lunakmu, View adalah penampilan datamu, dan Controller adalah logikanya. Cara terbaik untuk memahami MVC adalah dengan langsung menggunakan pustaka JavaScript yang mengadopsi desain ini.
 
-# 13.2 Tugas Pendahuluan
+## 13.2 Tugas Pendahuluan
 
 <details>
 
@@ -159,7 +159,7 @@ Bukalah repostori kode tugas besarmu dan carilah satu saja _design pattern_ yang
 
 </details>
 
-# 13.3 Tugas Mandiri
+## 13.3 Tugas Mandiri
 
 <details>
 

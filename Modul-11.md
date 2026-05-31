@@ -1,4 +1,4 @@
-# Penilaian Tugas Besar
+# Penilaian Tugas Besar CLO2
 
 | Properti | Nama |
 |--|--|
@@ -6,7 +6,7 @@
 | Tugas Pendahuluan | `TP_10`|
 | Tugas Mandiri | `TM_10` |
 
-# 11.1 Tugas Besar 
+## 11.1 Tugas Besar 
 
 Pada presentasi tugas besar, kamu diharuskan untuk menunjukan kemampuan dalam menerapkan dan memberi alasan penggunaan tools, teknik, teknologi, dan pendekatan terhadap konstruksi yang dilakukan.
 
@@ -16,7 +16,7 @@ Sesi terakhir presentasi adalah tanya jawab dengan per individu akan diminta mem
 
 Pada tanya jawab ini akan dinilai kemampuan kamu untuk merasionalisasikan penggunaan teknologi-teknologi konstruksi yang ada berdasarkan kelebihan dan kekurangan dari teknologi tersebut.
 
-# 11.2. Hal yang Harus Dipersiapkan 
+## 11.2. Hal yang Harus Dipersiapkan 
 Saat presentasi pastikan kamu sudah menyiapkan hal-hal berikut agar presentasi berjalan lancar:
 
 1. Laporan dan tayangan presentasi yang menjelaskan apa saja yang sudah diterapkan pada tugas besar.
@@ -25,12 +25,12 @@ Saat presentasi pastikan kamu sudah menyiapkan hal-hal berikut agar presentasi b
 
 4. Pengujian yang dapat didemonstrasikan pada saat presentasi.
 
-# 11.3 Tugas Pendahuluan
+## 11.3 Tugas Pendahuluan
 
 Isikan data kelompok dan repositori di [pranala ini](https://forms.gle/5B6j8CGAFvxPvefR7).
 
 Hanya ketua atau perwakilan saja yang mengumpulkan.
 
-# 11.4 Tugas Mandiri
+## 11.4 Tugas Mandiri
 
 Nilai tugas ini akan diambil dari presentasi dan peran individu.
