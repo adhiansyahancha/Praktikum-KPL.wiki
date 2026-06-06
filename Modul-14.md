@@ -195,6 +195,30 @@ function fetchOrderDetails(orderId, token) {
 
   <summary>Buka untuk melihat</summary>
 
-Ditunggu ya!
+Dari dua kode di bawah ini, mana yang kamu ingin cari masalahnya dan perbaiki di tengah-tengah malam, katakanlah jam 1 malam? Mengapa?
+
+```javascript
+function processUser(user) {
+  if (user) {
+    if (user.isActive) {
+      if (user.hasPermission) {
+        return doSomething(user)
+      }
+    }
+  }
+  return null
+}
+```
+
+```javascript
+function processUser(user) {
+  if (!isValidCandidate(user)) return null;
+  return doSomething(user);
+}
+
+function isValidCandidate(user) {
+  return user && user.isActive && user.hasPermission;
+}
+```
 
 </details>
